@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Fragrance Duo — ZARYA</title>
+  <meta name="description" content="Two worlds, one obsession. Discover Amber Dawn and Lueur de Mystère by ZARYA.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Jost:wght@300;400;500&family=Cinzel:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root{color-scheme:dark;--ink:#08080a;--bone:#f7f4ed;--muted:#b5b0a5;--gold:#c5a059;--line:rgba(247,244,237,.16)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--bone);font-family:Jost,sans-serif;font-weight:300}a{color:inherit;text-decoration:none}img{display:block;width:100%;height:100%;object-fit:cover}.topbar{height:76px;position:sticky;top:0;z-index:50;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 clamp(20px,5vw,72px);border-bottom:1px solid var(--line);background:rgba(8,8,10,.96);backdrop-filter:blur(14px)}.wordmark{font-family:Cinzel,serif;font-size:21px;letter-spacing:.24em}.header-icon{display:inline-flex;align-items:center;justify-content:center;color:var(--bone);width:34px;height:34px}.header-center{display:flex;align-items:center;justify-content:center}.header-center img{width:auto;height:56px;object-fit:contain}.header-left{justify-self:start}.header-right{justify-self:end}.nav{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}.hero{padding:clamp(30px,5vw,72px) clamp(18px,5vw,72px) 60px}.eyebrow{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:300}h1{font-family:Jost,sans-serif;font-size:clamp(42px,8vw,112px);font-weight:600;letter-spacing:.035em;line-height:.98;margin:0 0 22px;max-width:none;text-transform:uppercase} .duo-heading{font-size:clamp(23px,3vw,36px);font-weight:400;letter-spacing:.12em;text-transform:uppercase;margin:0 0 14px} .intro{max-width:700px;color:var(--muted);font-size:14px;line-height:1.9}.pair-image{margin-top:38px;aspect-ratio:16/9;max-height:760px;background:var(--ink);border:0;overflow:hidden}.pair-image img{object-fit:contain}.products{display:grid;grid-template-columns:1fr 1fr;border-top:0}.product{padding:clamp(22px,5vw,68px);border-right:0}.product:last-child{border-right:0}.product-image{aspect-ratio:4/5;background:var(--ink);border:0;overflow:hidden}.product-image img{object-fit:contain}.product h2{font-size:clamp(30px,4vw,50px);margin:24px 0 8px}.descriptor{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}.copy{color:var(--muted);font-size:13px;line-height:1.9;max-width:430px;margin-top:14px}.action{display:inline-block;margin-top:24px;border:1px solid rgba(247,244,237,.5);padding:13px 20px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;transition:.2s}.action:hover{background:var(--bone);color:var(--ink);border-color:var(--bone)}.note{font-size:11px;color:#827e76;line-height:1.7;margin-top:18px}.footer{padding:38px clamp(20px,5vw,72px);border-top:0;display:grid;grid-template-columns:1fr;gap:24px;color:var(--muted);font-size:10px;letter-spacing:.12em;text-transform:uppercase}.footer-brand{display:flex;flex-direction:column;align-items:flex-start;gap:10px}.footer-brand img{height:66px;width:auto;object-fit:contain}.footer-links{display:flex;flex-wrap:wrap;gap:12px 24px;line-height:1.8}.footer-copyright{font-size:9px;color:#706c66;letter-spacing:.1em}.footer a:hover,.nav:hover{color:var(--bone)}@media(max-width:700px){.topbar{height:64px;padding:0 16px}.header-center img{height:48px}.nav{font-size:9px}.products{grid-template-columns:1fr}.product{border-right:0;border-bottom:0}.pair-image{aspect-ratio:16/9}.footer{flex-direction:column}}
+  
+    /* Continuous campaign page: no section dividers or background bands; retain only the top navigation separator. */
+    body, .hero, .pair-image, .products, .product, .product-image, .footer, section, main, footer,
+    [class*="bg-obsidian"], [class*="bg-[#"] { background-color:#08080A !important; }
+    section, main, footer, .products, .product, .pair-image, .product-image { border-top:0 !important; border-bottom:0 !important; border-left:0 !important; border-right:0 !important; }
+    .border-b:not(header):not(.topbar), .border-t:not(header):not(.topbar), .border-l:not(header):not(.topbar), .border-r:not(header):not(.topbar) { border-width:0 !important; }
+    .products > * + * { border-left:0 !important; border-top:0 !important; }
+    .pair-image { background:#08080A !important; }
+  </style>
+</head>
+<body>
+  <header class="topbar" aria-label="ZARYA main navigation">
+    <a class="header-icon header-left" href="/fragrances/" aria-label="Open fragrance collection"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></a>
+    <a class="header-center" href="/" aria-label="ZARYA Home"><img src="/assets/images/hero_stag.webp" alt="ZARYA Stag Emblem"></a>
+    <a class="header-icon header-right" href="/fragrances/" aria-label="Explore fragrances"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M16 10V6.5a4 4 0 0 0-8 0V10M4.75 8.75h14.5l1 11.5H3.75z"/></svg></a>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>TWO WORLDS. ONE OBSESSION.</h1>
+      <h2 class="duo-heading">THE FRAGRANCE DUO</h2>
+      <p class="intro">Two distinct expressions, brought together in one considered pairing. Explore Amber Dawn and Lueur de Mystère through their individual character, visual language, and dedicated fragrance pages.</p>
+      <div class="pair-image">
+        <img src="/assets/images/amber_dawn_lueur_duo_detail.jpg.jpg.jpg" alt="ZARYA Amber Dawn and Lueur de Mystère presented together in the dedicated submenu duo photograph" fetchpriority="high">
+      </div>
+    </section>
+    <section class="products" aria-label="Explore each fragrance">
+      <article class="product">
+        <div class="product-image"><img src="/assets/images/amber_dawn_01.jpg.jpg" alt="ZARYA Amber Dawn fragrance bottle" loading="lazy"></div>
+        <p class="descriptor">Warm · Resinous · Luminous</p>
+        <h2>AMBER DAWN</h2>
+        <p class="copy">A glowing amber composition built around sun-warmed mandarin, crimson rose resin, smoked labdanum, sandalwood, and warm amber resin.</p>
+        <a class="action" href="/fragrance/amber-dawn/">Discover Amber Dawn</a>
+        <p class="note">100 ml — ₹6,500 · 50 ml — ₹5,000</p>
+      </article>
+      <article class="product">
+        <div class="product-image"><img src="/assets/images/lueur_de_mystere_01.jpg.jpg" alt="ZARYA Lueur de Mystère fragrance bottle" loading="lazy"></div>
+        <p class="descriptor">Dark Exotic Fruit · Creamy · Sensual</p>
+        <h2>LUEUR DE MYSTÈRE</h2>
+        <p class="copy">A dark, exotic and sensual direction with a creamy texture and a subtle spicy edge. The final fragrance notes and formulation remain to be confirmed.</p>
+        <a class="action" href="/fragrance/lueur-de-mystere/">Discover Lueur de Mystère</a>
+        <p class="note">100 ml — ₹6,500 · 50 ml — ₹5,000</p>
+      </article>
+    </section>
+  </main>
+  <footer class="footer" aria-label="Full site navigation">
+    <a href="/" class="footer-brand"><img src="/assets/images/hero_stag.webp" alt="ZARYA Stag Emblem" loading="lazy"><span>ZARYA — Haute Parfumerie</span></a>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="/fragrances/">Fragrances</a>
+      <a href="/journey/">Perfume Discovery Set</a>
+      <a href="/house/">The House</a>
+      <a href="/client-services/">Client Services</a>
+    </nav>
+    <p class="footer-copyright">© ZARYA — Haute Parfumerie</p>
+  </footer>
+</body>
+</html>

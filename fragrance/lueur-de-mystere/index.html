@@ -1,0 +1,3060 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LUEUR DE MYSTÈRE | ZARYA Haute Parfumerie</title>
+  <meta name="description" content="LUEUR DE MYSTÈRE by ZARYA. Champaca opens with a rich, apricot-like floral glow, while jasmine sambac, green mandarin leaf and cardamom create a green, spiced tension. Sandalwood and restrained benzoin settle into creamy shadow—sensual, intriguing and never sugary." />
+  <link rel="canonical" href="https://zaryaindustries.github.io/fragrance/lueur-de-mystere/" />
+  <meta property="og:type" content="product" />
+  <meta property="og:site_name" content="ZARYA" />
+  <meta property="og:title" content="LUEUR DE MYSTÈRE | ZARYA Haute Parfumerie" />
+  <meta property="og:description" content="Discover LUEUR DE MYSTÈRE by ZARYA, a signature fragrance from the House of ZARYA. Explore its presentation, bottle design, and fragrance story." />
+  <meta property="og:url" content="https://zaryaindustries.github.io/fragrance/lueur-de-mystere/" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="LUEUR DE MYSTÈRE | ZARYA Haute Parfumerie" />
+  <meta name="twitter:description" content="Discover LUEUR DE MYSTÈRE by ZARYA, a signature fragrance from the House of ZARYA. Explore its presentation, bottle design, and fragrance story." />
+
+  <!-- Fonts: Cormorant Garamond (Expressive Serif), Jost (Supporting Sans-Serif), Cinzel (Wordmark) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    window.tailwind = window.tailwind || {};
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#08080A',
+            'obsidian-dark': '#040405',
+            'obsidian-card': '#0E0E12',
+            charcoal: '#141419',
+            bone: '#F7F4ED',
+            'bone-muted': '#D8D4C8',
+            alabaster: '#EFECE3',
+            gold: '#C5A059',
+            'gold-light': '#E5CA85',
+            'gold-dark': '#8E6F30',
+            antiqueGold: '#C5A059',
+            antiqueGoldLight: '#E5CA85',
+            pewter: '#A8A6A0',
+            mineral: '#8E8C85',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Jost"', 'system-ui', 'sans-serif'],
+            cinzel: ['"Cinzel"', '"Cormorant Garamond"', 'serif'],
+            mono: ['"Jost"', 'system-ui', 'sans-serif'],
+          },
+          letterSpacing: {
+            'widest-plus': '0.3em',
+            'wide-caps': '0.2em',
+            'editorial': '0.14em',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    *, ::before, ::after { box-sizing: border-box; }
+    body, h1, h2, h3, h4, p, ul, li, dl, dt, dd { margin: 0; }
+    ul { list-style: none; padding: 0; }
+    a { color: inherit; text-decoration: none; }
+    img, svg, canvas, video { display: block; max-width: 100%; }
+    .hidden { display: none !important; }
+
+    html, body {
+      background-color: #08080A;
+      color: #F7F4ED;
+      font-family: 'Jost', system-ui, sans-serif;
+      font-weight: 300;
+      -webkit-font-smoothing: antialiased;
+    }
+    html { overflow-x: hidden; }
+    body { overflow-x: clip; }
+
+    ::selection {
+      background: #C5A059;
+      color: #08080A;
+    }
+
+    /* Ultra-Crisp 4K Emblem Rendering */
+    .emblem-4k-crisp {
+      image-rendering: auto;
+      -webkit-backface-visibility: hidden;
+      backface-visibility: hidden;
+      transform: translateZ(0);
+      filter: contrast(106%) brightness(1.04) drop-shadow(0 14px 32px rgba(0, 0, 0, 0.75)) drop-shadow(0 0 22px rgba(197, 160, 89, 0.16));
+    }
+
+    /* Restrained Custom Cursor (Desktop Pointer Only) */
+    @media (pointer: fine) {
+      .cursor-dot {
+        width: 5px;
+        height: 5px;
+        background-color: #F7F4ED;
+        border-radius: 50%;
+        position: fixed;
+        pointer-events: none;
+        z-index: 9999;
+        transform: translate(-50%, -50%);
+        transition: width 0.2s, height 0.2s, background-color 0.2s;
+      }
+      .cursor-ring {
+        width: 28px;
+        height: 28px;
+        border: 1px solid rgba(247, 244, 237, 0.25);
+        border-radius: 50%;
+        position: fixed;
+        pointer-events: none;
+        z-index: 9998;
+        transform: translate(-50%, -50%);
+        transition: transform 0.12s ease-out, width 0.25s, height 0.25s, border-color 0.25s;
+      }
+    }
+
+    /* 3D TILT ENGINE & STAGE */
+    .bottle-tilt-stage {
+      perspective: 1100px;
+      perspective-origin: center center;
+      transform-style: preserve-3d;
+    }
+
+    .bottle-tilt-card {
+      transform-style: preserve-3d;
+      position: relative;
+      will-change: transform;
+      touch-action: pan-y;
+      transition: box-shadow 0.4s ease, border-color 0.4s ease, opacity 0.35s ease;
+    }
+
+    .bottle-tilt-card:hover, .bottle-tilt-card.touching {
+      box-shadow: 0 24px 60px -12px rgba(0, 0, 0, 0.75);
+    }
+
+    .pop-3d-img {
+      transform: translateZ(28px);
+      transition: transform 0.35s ease;
+    }
+
+    .pop-3d-badge {
+      transform: translateZ(40px);
+      transition: transform 0.35s ease;
+    }
+
+    .pop-3d-text {
+      transform: translateZ(20px);
+      transition: transform 0.35s ease;
+    }
+
+    .glare-overlay {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at var(--glare-x, 50%) var(--glare-y, 50%), rgba(255,255,255,0.26) 0%, rgba(197,160,89,0.10) 35%, transparent 68%);
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      pointer-events: none;
+      mix-blend-mode: overlay;
+      z-index: 20;
+      border-radius: inherit;
+    }
+
+    .bottle-tilt-card:hover .glare-overlay,
+    .bottle-tilt-card.touching .glare-overlay {
+      opacity: 1;
+    }
+
+    .study-card {
+      transform-style: preserve-3d;
+      transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s ease, border-color 0.4s ease;
+    }
+
+    /* 4K Copperplate Engraving Reveal Animation for the Hangul Stag */
+    @keyframes hangulEngraveReveal {
+      0% {
+        opacity: 0;
+        filter: contrast(190%) brightness(0.45) sepia(25%);
+        -webkit-clip-path: inset(100% 0 0 0);
+        clip-path: inset(100% 0 0 0);
+        transform: translateY(10px) scale(0.985);
+      }
+      55% {
+        opacity: 0.92;
+        filter: contrast(130%) brightness(0.92) sepia(12%);
+        -webkit-clip-path: inset(0% 0 0 0);
+        clip-path: inset(0% 0 0 0);
+        transform: translateY(0px) scale(1);
+      }
+      100% {
+        opacity: 1;
+        filter: contrast(108%) brightness(1.03) drop-shadow(0 18px 42px rgba(0, 0, 0, 0.75)) drop-shadow(0 0 28px rgba(197, 160, 89, 0.18));
+        -webkit-clip-path: inset(0% 0 0 0);
+        clip-path: inset(0% 0 0 0);
+        transform: translateY(0px) scale(1);
+      }
+    }
+
+    @keyframes wordmarkFadeUp {
+      0% {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes heroCinemaPan {
+      0% {
+        transform: scale(1.04) translate3d(0%, 0%, 0);
+      }
+      50% {
+        transform: scale(1.11) translate3d(-1.2%, -0.8%, 0);
+      }
+      100% {
+        transform: scale(1.04) translate3d(0%, 0%, 0);
+      }
+    }
+
+    .hero-cinema-motion {
+      animation: heroCinemaPan 28s ease-in-out infinite;
+      will-change: transform;
+    }
+
+    .animate-hangul {
+      animation: hangulEngraveReveal 2.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      will-change: clip-path, filter, opacity, transform;
+    }
+
+    .animate-wordmark-delay {
+      opacity: 0;
+      animation: wordmarkFadeUp 1.3s cubic-bezier(0.22, 1, 0.36, 1) 0.75s forwards;
+    }
+
+    .animate-copy-delay {
+      opacity: 0;
+      animation: wordmarkFadeUp 1.3s cubic-bezier(0.22, 1, 0.36, 1) 1.15s forwards;
+    }
+
+    #hero-stag-container {
+      transform-style: preserve-3d;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform;
+    }
+
+
+    /* ===== ZARYA 3.3 refinements ===== */
+    :root { --hdr: 5rem; }
+    @media (min-width: 640px) { :root { --hdr: 6rem; } }
+    #site-header { transition: background-color 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease; }
+    #site-header.hero-top-mode { background-color: rgba(8, 8, 10, 0.45) !important; border-bottom-color: rgba(255, 255, 255, 0.06) !important; }
+    #header-emblem-btn { transform-origin: center center; will-change: transform; }
+    #hero-pin { top: var(--hdr); height: calc(100svh - var(--hdr)); }
+    #hero-stag-scale { transform-origin: 50% 45%; will-change: transform, opacity; }
+    #hero-copy { will-change: opacity, transform; }
+    .prod-thumb-btn { transition: all 0.25s ease; }
+    .prod-thumb-btn[aria-current="true"] { border-color: #08080A; background-color: rgba(255,255,255,0.92); padding: 3px; box-shadow: 0 2px 10px rgba(0,0,0,0.18); }
+    .frag-open-cue { transition: transform .4s cubic-bezier(.22,1,.36,1), background-color .35s ease, color .35s ease, border-color .35s ease; }
+    .frag-image-btn:hover .frag-open-cue, .frag-image-btn:focus-visible .frag-open-cue { transform: scale(1.06); background-color: #C5A059; border-color: #C5A059; color: #08080A; }
+    .frag-image-btn img { transition: transform 1.1s cubic-bezier(.22,1,.36,1); }
+    .frag-image-btn:hover img { transform: scale(1.025); }
+    .frag-link { border-bottom: 1px solid currentColor; padding-bottom: 3px; }
+    .frag-link:hover { color: #C5A059; }
+    .size-opt[aria-pressed="true"] { border-color: #C5A059; background: rgba(197,160,89,.12); }
+    #zarya-lightbox { display: none; background-color: rgba(5, 5, 7, 0.97); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); z-index: 10000; }
+    #zarya-lightbox.open { display: flex; }
+    #zarya-lightbox-img { transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1); }
+    #zarya-lightbox-img.is-zoomed { transform: scale(1.45); cursor: zoom-out; }
+    @media (prefers-reduced-motion: reduce) {
+      #hero-stag-scale { transform: none !important; }
+      #hero-copy { opacity: 1 !important; transform: none !important; }
+    }
+
+    /* Active nav indicator */
+    .nav-view-btn.is-active {
+      color: #F7F4ED;
+      border-bottom: 1px solid #C5A059;
+    }
+
+    /* Reduced motion override */
+    @media (prefers-reduced-motion: reduce) {
+      *, ::before, ::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      .animate-hangul, .animate-wordmark-delay, .animate-copy-delay, .hero-cinema-motion {
+        opacity: 1 !important;
+        transform: none !important;
+        animation: none !important;
+        -webkit-clip-path: none !important;
+        clip-path: none !important;
+      }
+    }
+  
+    /* Continuous editorial flow: remove section dividers and keep one consistent page surface. The site header rule is intentionally untouched. */
+    .app-view section, .app-view footer { background-color: #08080A !important; border-top: 0 !important; border-bottom: 0 !important; }
+    .app-view > div { background-color: #08080A !important; }
+    .app-view .border-b, .app-view .border-t, .app-view .border-l, .app-view .border-r { border-width: 0 !important; }
+    #hero-pin { border-bottom: 0 !important; }
+  
+    /* Continuous visual flow: unify page surfaces and remove all section dividers except the header separator. */
+    body, main, main > div, section, footer, .hero, .products, .product, .pair-image, .product-image,
+    [class*="bg-obsidian"], [class*="bg-[#"] { background-color:#08080A !important; }
+    section, main, footer, .products, .product { border-top:0 !important; border-bottom:0 !important; border-left:0 !important; border-right:0 !important; }
+    .border-b:not(header):not(.topbar), .border-t:not(header):not(.topbar), .border-l:not(header):not(.topbar), .border-r:not(header):not(.topbar) { border-width:0 !important; }
+    .divide-y > :not([hidden]) ~ :not([hidden]) { border-top-width:0 !important; }
+    .products > * + * { border-left:0 !important; border-top:0 !important; }
+  
+    /* No decorative divider lines outside the header separator. */
+    body .frag-link, body .nav-view-btn.is-active { border-bottom:0 !important; }
+  </style>
+</head>
+<body class="bg-obsidian text-bone antialiased selection:bg-gold selection:text-obsidian relative">
+
+  <!-- Custom Restrained Cursor Elements -->
+  <div id="cursor-dot" class="cursor-dot hidden md:block"></div>
+  <div id="cursor-ring" class="cursor-ring hidden md:block"></div>
+
+  <!-- Full-Screen Magnifier Lightbox (Opaque Backdrop, Angle Switcher & Zoom Toggle) -->
+  <div id="zarya-lightbox" class="fixed inset-0 flex-col justify-between p-4 sm:p-8 select-none" onclick="handleLightboxBackdropClick(event)" role="dialog" aria-modal="true" aria-label="Magnified product photograph">
+    <!-- Top Bar -->
+    <div class="relative z-20 max-w-5xl w-full mx-auto flex items-center justify-between gap-4 pb-3 border-b border-white/10">
+      <span id="zarya-lightbox-caption" class="text-[11px] font-sans uppercase tracking-wide-caps text-gold truncate">ZARYA — Haute Parfumerie</span>
+      <div class="flex items-center gap-2.5">
+        <button id="zarya-lightbox-zoom-btn" type="button" onclick="toggleLightboxZoom(event)" class="px-3 py-1.5 border border-white/20 bg-obsidian-card text-bone hover:border-gold hover:text-gold text-[10px] font-sans uppercase tracking-wide-caps transition-colors">
+          Zoom +
+        </button>
+        <button type="button" onclick="closeLightbox()" class="px-3.5 py-1.5 border border-white/25 bg-obsidian-card text-bone hover:border-gold hover:text-gold text-[10px] font-sans uppercase tracking-wide-caps transition-colors" aria-label="Close magnifier">
+          Close ✕
+        </button>
+      </div>
+    </div>
+
+    <!-- Center Image Stage with Prev/Next Controls -->
+    <div class="relative z-10 flex-1 min-h-0 flex items-center justify-center overflow-hidden my-3">
+      <button id="zarya-lightbox-prev" type="button" onclick="stepLightboxImage(-1, event)" class="hidden sm:flex absolute left-2 sm:left-6 z-20 w-10 h-10 border border-white/20 bg-obsidian-card/90 text-bone hover:border-gold hover:text-gold items-center justify-center text-lg transition-colors" aria-label="Previous angle">‹</button>
+      <img id="zarya-lightbox-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" onclick="toggleLightboxZoom(event)" class="max-h-[72svh] max-w-[82vw] sm:max-w-[70vw] w-auto h-auto object-contain border border-white/10 shadow-2xl cursor-zoom-in" />
+      <button id="zarya-lightbox-next" type="button" onclick="stepLightboxImage(1, event)" class="hidden sm:flex absolute right-2 sm:right-6 z-20 w-10 h-10 border border-white/20 bg-obsidian-card/90 text-bone hover:border-gold hover:text-gold items-center justify-center text-lg transition-colors" aria-label="Next angle">›</button>
+    </div>
+
+    <!-- Bottom Thumbnail Strip Inside Lightbox -->
+    <div id="zarya-lightbox-thumbs" class="relative z-20 flex items-center justify-center gap-2.5 pt-2"></div>
+  </div>
+
+  <!-- Toast Notification for Shopping Bag Actions -->
+  <div id="bag-toast" class="fixed bottom-6 right-6 z-50 bg-obsidian-card border border-gold/60 text-bone px-5 py-3.5 shadow-2xl hidden items-center space-x-4 text-xs font-sans">
+    <span class="w-1.5 h-1.5 rounded-full bg-gold"></span>
+    <span id="bag-toast-text">Added to your ZARYA Shopping Bag.</span>
+    <button type="button" onclick="openCartDrawer()" class="text-gold uppercase tracking-wide-caps text-[10px] underline underline-offset-4">View Bag</button>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- STICKY GLOBAL NAVIGATION (Minimalist Lockup + Just Shopping Bag Icon)  -->
+  <!-- ===================================================================== -->
+  <header id="site-header" class="sticky top-0 z-40 bg-obsidian/95 backdrop-blur-md border-b border-white/10 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-20 sm:h-24 flex items-center justify-between">
+
+      <!-- Left: Claude 3.1 Architectural 2-Line Menu Trigger + Desktop Page Tabs -->
+      <div class="flex flex-1 items-center space-x-6 sm:space-x-8">
+        <button
+          id="menu-drawer-toggle"
+          type="button"
+          onclick="openNavDrawer()"
+          class="p-2 -ml-2 text-bone/90 hover:text-gold transition-colors flex items-center space-x-2.5 focus:outline-none"
+          aria-label="Open navigation menu"
+          aria-controls="nav-drawer"
+          aria-expanded="false"
+        >
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round">
+            <line x1="4" y1="8" x2="20" y2="8" />
+            <line x1="4" y1="16" x2="20" y2="16" />
+          </svg>
+          <span class="hidden sm:inline text-[10px] font-sans uppercase tracking-wide-caps text-bone/80">Menu</span>
+        </button>
+
+        <nav class="hidden xl:flex items-center space-x-7 text-[11px] font-sans tracking-wide-caps uppercase text-mineral" aria-label="Primary Page Views">
+          <button type="button" onclick="navigateTo('fragrances')" data-nav-view="fragrances" class="nav-view-btn py-1 hover:text-bone transition-colors">Fragrances</button>
+          <button type="button" onclick="navigateTo('journey')" data-nav-view="journey" class="nav-view-btn py-1 hover:text-bone transition-colors">Perfume Discovery Set</button>
+          <button type="button" onclick="navigateTo('house')" data-nav-view="house" class="nav-view-btn py-1 hover:text-bone transition-colors">The House</button>
+        </nav>
+      </div>
+
+      <!-- Center: High-Resolution Stag & ZARYA Emblem Lockup -->
+      <button id="header-emblem-btn" type="button" onclick="navigateTo('home')" class="flex flex-col items-center justify-center group focus:outline-none py-1" aria-label="ZARYA Home">
+        <img
+          src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+          data-zarya-src="hero_stag"
+          alt="ZARYA Royal Stag Emblem"
+          width="902"
+          height="1309"
+          class="h-14 sm:h-16 w-auto object-contain emblem-4k-crisp group-hover:scale-105 transition-transform duration-300"
+        />
+      </button>
+
+      <!-- Right: Just the Minimal Shopping Bag Icon (with subtle count inside bag) -->
+      <div class="flex flex-1 items-center justify-end space-x-6 sm:space-x-8">
+        <button
+          type="button"
+          onclick="navigateTo('client-services')"
+          class="hidden lg:inline-flex items-center text-[11px] font-sans uppercase tracking-wide-caps text-mineral hover:text-bone transition-colors"
+        >
+          Client Services
+        </button>
+
+        <!-- Minimal Shopping Bag Icon -->
+        <button
+          id="header-bag-btn"
+          type="button"
+          onclick="openCartDrawer()"
+          class="relative p-2 -mr-2 text-bone/90 hover:text-gold transition-colors inline-flex items-center justify-center focus:outline-none"
+          aria-label="Open Shopping Bag"
+        >
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.35" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M16 10V6.5a4 4 0 00-8 0V10M4.75 8.75h14.5l1 11.5H3.75l1-11.5z" />
+          </svg>
+          <span id="cart-count-badge" class="absolute top-[58%] left-1/2 -translate-x-1/2 -translate-y-1/2 text-[9px] font-sans font-medium text-bone leading-none pointer-events-none">0</span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- SLIDE-OUT EDITORIAL NAVIGATION DRAWER (Submenus Open Dedicated Views) -->
+  <!-- ===================================================================== -->
+  <div id="nav-drawer-backdrop" class="fixed inset-0 z-50 bg-obsidian/80 backdrop-blur-sm hidden opacity-0 transition-opacity duration-300" onclick="closeNavDrawer()"></div>
+  <aside id="nav-drawer" class="fixed top-0 left-0 bottom-0 z-50 w-full max-w-md bg-obsidian-dark border-r border-white/10 p-7 sm:p-10 flex flex-col justify-between transform -translate-x-full transition-transform duration-300 overflow-y-auto" aria-label="Site Directory" role="dialog" aria-modal="true">
+    <div>
+      <!-- Top Bar -->
+      <div class="flex items-center justify-between pb-6 border-b border-white/10">
+        <div class="flex items-center">
+          <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-zarya-src="stag_emblem" alt="ZARYA Stag Emblem" class="h-12 w-auto object-contain emblem-4k-crisp" />
+        </div>
+        <button type="button" onclick="closeNavDrawer()" class="text-xs font-sans uppercase tracking-wide-caps text-mineral hover:text-bone">
+          Close ✕
+        </button>
+      </div>
+
+      <!-- Primary Dedicated Views -->
+      <div class="mt-8 space-y-1">
+        <p class="text-[10px] font-sans uppercase tracking-wide-caps text-gold mb-3">House Destinations</p>
+        <button type="button" onclick="navigateTo('home')" class="w-full text-left py-2.5 flex items-baseline justify-between group border-b border-white/5">
+          <span class="font-serif text-2xl text-bone group-hover:text-gold transition-colors">Home</span>
+        </button>
+        <button type="button" onclick="navigateTo('fragrances')" class="w-full text-left py-2.5 flex items-baseline justify-between group border-b border-white/5">
+          <span class="font-serif text-2xl text-bone group-hover:text-gold transition-colors">The Fragrances</span>
+        </button>
+        <button type="button" onclick="openDiscoverySubmenu(6)" class="w-full text-left py-2.5 flex items-baseline justify-between group border-b border-white/5">
+          <span class="font-serif text-2xl text-bone group-hover:text-gold transition-colors">Perfume Discovery Set</span>
+        </button>
+        <button type="button" onclick="navigateTo('house')" class="w-full text-left py-2.5 flex items-baseline justify-between group border-b border-white/5">
+          <span class="font-serif text-2xl text-bone group-hover:text-gold transition-colors">The House</span>
+        </button>
+        <button type="button" onclick="navigateTo('client-services')" class="w-full text-left py-2.5 flex items-baseline justify-between group border-b border-white/5">
+          <span class="font-serif text-2xl text-bone group-hover:text-gold transition-colors">Client Services</span>
+        </button>
+      </div>
+
+      <!-- Data-driven fragrance navigation: Fragrances for Men / Fragrances for Women -->
+      <div id="fragrance-menu-list" class="mt-7"></div>
+
+      <!-- Perfume Discovery Set in Column Menu Window -->
+      <div class="mt-7 p-4 bg-obsidian border border-gold/30 space-y-3">
+        <div class="flex items-center justify-between">
+          <span class="text-[10px] font-sans uppercase tracking-wide-caps text-gold">Perfume Discovery Set</span>
+          <span class="text-[10px] font-sans text-bone">10 ml Atomizers</span>
+        </div>
+        <p class="text-[11px] font-sans text-mineral leading-relaxed">
+          Curate your bespoke Set of 3 × 10 ml (₹3,750) or Set of 6 × 10 ml (₹5,500) in our presentation coffret.
+        </p>
+        <div class="grid grid-cols-2 gap-2 pt-1">
+          <button type="button" onclick="closeNavDrawer(); openDiscoverySubmenu(3);" class="px-2.5 py-2 border border-white/15 hover:border-gold text-[10px] font-sans text-bone text-center transition-colors">
+            Set of 3 · ₹3,750
+          </button>
+          <button type="button" onclick="closeNavDrawer(); openDiscoverySubmenu(6);" class="px-2.5 py-2 bg-bone text-obsidian hover:bg-gold text-[10px] font-sans uppercase tracking-wide-caps font-medium text-center transition-colors">
+            Set of 6 · ₹5,500
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="pt-6 border-t border-white/10 text-[10px] font-sans uppercase tracking-wide-caps text-mineral flex justify-between">
+      <span>House of Zarya Industries</span>
+      <span>The House of ZARYA</span>
+    </div>
+  </aside>
+
+  <!-- ===================================================================== -->
+  <!-- SLIDE-OUT SHOPPING BAG / CART DRAWER                                  -->
+  <!-- ===================================================================== -->
+  <div id="cart-drawer-backdrop" class="fixed inset-0 z-50 bg-obsidian/80 backdrop-blur-sm hidden opacity-0 transition-opacity duration-300" onclick="closeCartDrawer()"></div>
+  <aside id="cart-drawer" class="fixed top-0 right-0 bottom-0 z-50 w-full max-w-md bg-obsidian-dark border-l border-white/10 p-6 sm:p-8 flex flex-col justify-between transform translate-x-full transition-transform duration-300 overflow-y-auto" aria-label="Shopping Bag">
+    <div>
+      <!-- Top Bar -->
+      <div class="flex items-center justify-between pb-5 border-b border-white/10">
+        <div>
+          <span class="text-[10px] font-sans uppercase tracking-wide-caps text-gold block">Haute Parfumerie Allocation</span>
+          <h2 class="font-serif text-2xl text-bone font-normal">Shopping Bag</h2>
+        </div>
+        <button type="button" onclick="closeCartDrawer()" class="text-xs font-sans uppercase tracking-wide-caps text-mineral hover:text-bone">
+          Close ✕
+        </button>
+      </div>
+
+      <!-- Empty Bag State -->
+      <div id="cart-empty-state" class="py-16 text-center space-y-5">
+        <p class="font-serif text-2xl text-bone-muted">Your shopping bag is currently empty.</p>
+        <p class="text-xs text-mineral font-sans max-w-xs mx-auto leading-relaxed">
+          Explore all twelve ZARYA fragrances across the men’s and women’s collections.
+        </p>
+        <div class="pt-2 flex flex-col gap-3">
+          <button type="button" onclick="closeCartDrawer(); navigateTo('fragrances');" class="w-full py-3.5 bg-bone text-obsidian text-xs font-sans uppercase tracking-wide-caps font-medium hover:bg-gold transition-colors">
+            Explore the Fragrances
+          </button>
+        </div>
+      </div>
+
+      <!-- Populated Bag Items Container -->
+      <div id="cart-items-wrapper" class="hidden space-y-6 mt-6">
+        <div id="cart-items-list" class="space-y-4 divide-y divide-white/10"></div>
+
+        <!-- Complimentary Samples Selector -->
+        <div class="pt-4 border-t border-white/10 space-y-2.5">
+          <div class="flex justify-between items-baseline">
+            <label for="cart-sample-select" class="text-[10px] font-sans uppercase tracking-wide-caps text-gold">Complimentary 2 ml Vial Duo</label>
+            <span class="text-[10px] text-mineral uppercase">Included</span>
+          </div>
+          <select id="cart-sample-select" class="w-full bg-obsidian border border-white/15 px-3 py-2 text-xs text-bone focus:border-gold focus:outline-none">
+            <option value="new-seduction-the-unresisted">NEW SEDUCTION &amp; THE UNRESISTED (2 × 2 ml)</option>
+            <option value="the-unresisted-after-hours">THE UNRESISTED &amp; AFTER HOURS (2 × 2 ml)</option>
+            <option value="new-seduction-after-hours">NEW SEDUCTION &amp; AFTER HOURS (2 × 2 ml)</option>
+            <option value="luma-musk-iris-affair">LUMA MUSK &amp; IRIS AFFAIR (2 × 2 ml)</option>
+            <option value="iris-affair-valor-velvet">IRIS AFFAIR &amp; VALOR VELVET (2 × 2 ml)</option>
+            <option value="luma-musk-valor-velvet">LUMA MUSK &amp; VALOR VELVET (2 × 2 ml)</option>
+          </select>
+        </div>
+
+        <!-- Checkout Form Step (Toggled inside drawer) -->
+        <form id="cart-checkout-form" onsubmit="handleCheckoutSubmit(event)" class="hidden pt-5 border-t border-white/10 space-y-3.5 text-xs font-sans">
+          <p class="text-[10px] uppercase tracking-wide-caps text-gold">Client Delivery &amp; Allocation Details</p>
+          <div>
+            <label for="chk-name" class="block text-[10px] uppercase tracking-wide-caps text-mineral mb-1">Full Name</label>
+            <input id="chk-name" type="text" required placeholder="Your full name" class="w-full bg-obsidian border border-white/15 px-3.5 py-2.5 text-bone focus:border-gold focus:outline-none" />
+          </div>
+          <div>
+            <label for="chk-email" class="block text-[10px] uppercase tracking-wide-caps text-mineral mb-1">Email Address</label>
+            <input id="chk-email" type="email" required placeholder="client@domain.com" class="w-full bg-obsidian border border-white/15 px-3.5 py-2.5 text-bone focus:border-gold focus:outline-none" />
+          </div>
+          <div>
+            <label for="chk-address" class="block text-[10px] uppercase tracking-wide-caps text-mineral mb-1">Delivery Address &amp; City</label>
+            <input id="chk-address" type="text" required placeholder="Street address, City, Postal Code, Country" class="w-full bg-obsidian border border-white/15 px-3.5 py-2.5 text-bone focus:border-gold focus:outline-none" />
+          </div>
+          <button type="submit" class="w-full py-3.5 bg-gold text-obsidian text-xs font-sans uppercase tracking-wide-caps font-medium hover:bg-gold-light transition-colors">
+            Prepare Reservation Summary
+          </button>
+        </form>
+
+        <!-- Order Confirmed Message -->
+        <div id="cart-order-confirmed" class="hidden p-5 border border-gold/50 bg-obsidian space-y-2 text-xs font-sans">
+          <p class="text-[10px] uppercase tracking-wide-caps text-gold">Reservation Preview Prepared</p>
+          <p id="cart-order-ref" class="font-serif text-xl text-bone">Preview reference</p>
+          <div id="cart-reservation-summary" class="text-mineral leading-relaxed whitespace-pre-line"></div>
+          <p class="text-mineral leading-relaxed">This is a preview only. No order has been sent, no payment has been taken, and no delivery has been booked. The site needs a connected order-processing service before reservations can be submitted.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cart Footer Summary -->
+    <div id="cart-footer-summary" class="hidden pt-5 border-t border-white/10 space-y-4">
+      <div class="space-y-1.5 text-xs font-sans">
+        <div class="flex justify-between text-mineral">
+          <span>Insured Archival Packaging &amp; Courier</span>
+          <span class="text-bone">Complimentary</span>
+        </div>
+        <div class="flex justify-between items-baseline pt-2 border-t border-white/5">
+          <span class="uppercase tracking-wide-caps text-[11px] text-bone">Subtotal</span>
+          <span id="cart-subtotal" class="font-serif text-2xl text-bone">₹0</span>
+        </div>
+      </div>
+      <div class="flex flex-col gap-2.5">
+        <button id="cart-proceed-btn" type="button" onclick="toggleCheckoutForm()" class="w-full py-3.5 bg-bone text-obsidian text-xs font-sans uppercase tracking-wide-caps font-medium hover:bg-gold transition-colors">
+          Proceed to Checkout
+        </button>
+        <button type="button" onclick="clearCart()" class="w-full py-2 text-[10px] font-sans uppercase tracking-wide-caps text-mineral hover:text-bone transition-colors">
+          Clear Shopping Bag
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ===================================================================== -->
+  <!-- MULTI-VIEW MAIN CONTAINER                                             -->
+  <!-- ===================================================================== -->
+  <main id="app-views">
+
+    <!-- =================================================================== -->
+    <!-- VIEW 1: HOME (Shortened, Purposeful, Zero Duplicate Bottles)        -->
+    <!-- =================================================================== -->
+    <div id="view-home" class="app-view">
+
+      <!-- 01. CINEMATIC HERO — Unified 4K Royal Stag Emblem & Curtain Scroll Reveal -->
+      <section id="hero" class="relative" style="height: calc(100svh - var(--hdr));">
+        <div id="hero-pin" class="sticky overflow-hidden flex flex-col justify-between border-b border-white/10 bg-obsidian" style="top: var(--hdr); height: calc(100svh - var(--hdr));">
+
+          <div class="absolute inset-0 z-0 overflow-hidden pointer-events-none">
+            <video id="hero-video" autoplay muted loop playsinline poster="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-zarya-poster="hero_landscape" class="w-full h-full object-cover object-center opacity-45 hero-cinema-motion" aria-hidden="true"></video>
+            <img id="hero-parallax-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-zarya-src="hero_landscape" alt="Architectural stone colonnade overlooking a mist-shrouded highland valley" class="absolute inset-0 w-full h-full object-cover object-center opacity-35 hero-cinema-motion" />
+            <canvas id="hero-particles" class="absolute inset-0 w-full h-full pointer-events-none opacity-65"></canvas>
+            <div class="absolute inset-0 bg-gradient-to-b from-obsidian/90 via-obsidian/55 to-obsidian"></div>
+            <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_transparent_15%,_#08080A_85%)]"></div>
+          </div>
+
+          <!-- Centre stage: High-Resolution ZARYA Royal Stag & Gold Wordmark Lockup -->
+          <div id="hero-center-stage" class="relative z-10 flex-1 min-h-0 flex items-center justify-center px-4 pt-4 sm:pt-6">
+            <div id="hero-stag-container" class="relative flex flex-col items-center justify-center">
+              <div id="hero-glow" class="absolute w-64 h-64 sm:w-96 sm:h-96 rounded-full bg-gold/15 blur-3xl pointer-events-none"></div>
+              <div id="hero-stag-scale" class="relative flex flex-col items-center justify-center">
+                <img
+                  id="hero-hangul-mark"
+                  src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+                  data-zarya-src="hero_stag"
+                  alt="ZARYA — Royal Stag Emblem"
+                  width="902"
+                  height="1309"
+                  class="h-[42svh] sm:h-[52svh] max-h-[460px] w-auto object-contain emblem-4k-crisp select-none"
+                />
+                <span class="mt-3 text-[9px] sm:text-[10px] font-sans uppercase tracking-[0.32em] text-gold/90 select-none">Haute Parfumerie</span>
+              </div>
+            </div>
+          </div>
+
+          <h1 class="sr-only">ZARYA — Haute Parfumerie</h1>
+
+          <!-- Copy + actions immediately visible, receding smoothly as the next section slides over -->
+          <div id="hero-copy" class="relative z-10 flex-shrink-0 text-center px-6 pt-1 pb-8 sm:pb-10">
+            <p class="font-serif italic text-base sm:text-xl text-bone-muted max-w-xl mx-auto leading-snug">
+              An expression of quiet sovereignty—rare extrait concentrations housed in hand-finished optical crystal for those who command an unforgettable presence.
+            </p>
+            <div class="mt-5 flex flex-wrap justify-center items-center gap-3 sm:gap-5">
+              <button type="button" onclick="navigateTo('fragrances')" class="px-7 py-3 bg-bone text-obsidian text-[11px] sm:text-xs font-sans uppercase tracking-wide-caps font-medium hover:bg-gold transition-all duration-300">Explore the Fragrances</button>
+              <button type="button" onclick="navigateTo('house')" class="px-6 py-3 border border-white/20 text-bone hover:border-bone text-[11px] sm:text-xs font-sans uppercase tracking-wide-caps transition-all duration-300">Discover the House</button>
+            </div>
+
+          </div>
+
+          <div id="hero-scroll-cue" class="absolute bottom-2.5 inset-x-0 z-10 text-center text-[10px] font-sans uppercase tracking-wide-caps text-mineral pointer-events-none">
+            Scroll <span class="inline-block">↓</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02. THE THREE-BOTTLE COMPOSITION — slides directly over the pinned hero -->
+      <section id="trio" class="relative z-10 bg-obsidian-card text-bone border-b border-white/10" style="box-shadow: 0 -40px 80px rgba(0,0,0,.65);">
+        <div class="max-w-5xl mx-auto px-5 sm:px-8 pt-16 sm:pt-24 pb-16 sm:pb-24 text-center">
+          <div>
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-zarya-src="trio_composition" alt="The three ZARYA fragrances together — NEW SEDUCTION, THE UNRESISTED and AFTER HOURS" width="1199" height="1312" class="w-full max-w-3xl h-auto mx-auto select-none border border-white/10" />
+          </div>
+        </div>
+      </section>
+
+      <!-- 03. THE THREE FRAGRANCES — preserving original dark obsidian main page colors & no prices on main page -->
+      <div id="home-collection" class="relative z-10 border-y border-white/10 bg-obsidian-card text-bone">
+        <section class="max-w-7xl mx-auto px-5 sm:px-8 py-16 sm:py-24" aria-labelledby="home-fragrance-title">
+          <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6">
+            <div>
+              <p class="text-[10px] font-sans uppercase tracking-wide-caps text-gold">The ZARYA Collection</p>
+              <h2 id="home-fragrance-title" class="font-serif text-4xl sm:text-6xl font-normal mt-3">Fragrance, considered.</h2>
+              <p class="mt-3 max-w-xl text-sm leading-relaxed text-bone-muted">Explore six compositions for men and six for women. Each fragrance has its own dossier, with product photography and approved formulation details to be completed from the final briefs.</p>
+            </div>
+            <div class="flex flex-wrap gap-3">
+              <button type="button" onclick="shopCollection('men')" class="px-6 py-3 border border-gold/70 text-[11px] uppercase tracking-wide-caps text-bone hover:bg-gold hover:text-obsidian transition-colors">Shop Now →</button>
+              <button type="button" onclick="shopCollection('women')" class="px-6 py-3 border border-white/25 text-[11px] uppercase tracking-wide-caps text-bone hover:border-gold transition-colors">Shop Now →</button>
+            </div>
+          </div>
+          <div class="mt-10">
+            <div class="flex items-baseline justify-between gap-4 mb-4">
+              <h3 class="font-serif text-2xl sm:text-3xl">Explore the fragrances</h3>
+              <button type="button" onclick="navigateTo('fragrances')" class="text-[10px] uppercase tracking-wide-caps text-gold hover:text-bone shrink-0">View all 12 →</button>
+            </div>
+            <div id="home-fragrance-preview" class="flex gap-4 overflow-x-auto pb-3 snap-x snap-mandatory" aria-label="Scrollable fragrance preview"></div>
+          </div>
+        </section>
+      </div>
+
+      <!-- 04. PERFUME DISCOVERY SET — Appears BEFORE The House on the Main Page, Clickable to Open Discovery Submenu -->
+      <section id="frag-discovery-main" class="relative bg-obsidian-card text-bone border-b border-white/10" aria-labelledby="frag-discovery-main-title">
+        <div class="max-w-6xl mx-auto px-6 sm:px-8 py-20 sm:py-32 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+          <div class="lg:order-2">
+            <button type="button" onclick="openDiscoverySubmenu(6)" class="frag-image-btn group relative block w-full max-w-[520px] mx-auto overflow-hidden border border-white/10 focus:outline-none" aria-label="Open the Perfume Discovery Set submenu">
+              <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-zarya-src="discovery_coffret" alt="ZARYA Perfume Discovery Set — 6 × 10 ml travel atomizers" width="1120" height="625" class="w-full h-auto block select-none" />
+              <span class="frag-open-cue absolute bottom-3.5 right-3.5 w-9 h-9 bg-obsidian/85 backdrop-blur-md border border-gold/55 text-gold flex items-center justify-center shadow-lg" aria-hidden="true"><svg class="w-3.5 h-3.5" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square"><path d="M8 3v10M3 8h10" /></svg></span>
+            </button>
+          </div>
+          <div class="text-center lg:text-left">
+            <h2 id="frag-discovery-main-title" class="font-serif text-5xl sm:text-7xl font-normal mt-3 leading-[1.05] text-bone">Perfume Discovery Set</h2>
+            <p class="mt-4 text-[11px] sm:text-xs font-sans uppercase tracking-wide-caps text-gold">SET OF 6 × 10 ML &nbsp;·&nbsp; SET OF 3 × 10 ML</p>
+            <p class="mt-5 font-serif italic text-lg sm:text-xl leading-relaxed text-bone-muted">
+              Compose a personal wardrobe of 10 ml travel atomizers across the full ZARYA fragrance collection.
+            </p>
+            <div class="mt-8 pt-6 border-t border-white/10 flex flex-wrap justify-center lg:justify-start items-center gap-6">
+              <button type="button" onclick="openDiscoverySubmenu(6)" class="frag-link text-[11px] font-sans uppercase tracking-wide-caps text-gold">Compose Your Discovery Set &nbsp;→</button>
+              <button type="button" onclick="openDiscoverySubmenu(3)" class="text-[11px] font-sans uppercase tracking-wide-caps text-mineral hover:text-bone transition-colors">Explore Set of 3 &nbsp;→</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 05. THE HOUSE OF ZARYA (Bottle Next to Letter Pad + Elevated Brand Philosophy) -->
+      <section class="py-20 sm:py-28 bg-obsidian text-bone border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6 sm:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+            <div class="lg:col-span-6 space-y-6">
+              <div class="border border-white/10 bg-obsidian-card p-2.5">
+                <img
+                  src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+                  data-zarya-src="craft_macro"
+                  alt="ZARYA brushed antique brass cap engraved with the left-facing Royal Stag beside blind-debossed ZARYA stationery"
+                  class="w-full aspect-[4/3] object-cover"
+                />
+              </div>
+              <div class="bg-obsidian-card border border-white/10 p-5 flex items-center gap-5">
+                <div class="w-20 flex-shrink-0 bg-obsidian-dark p-3 border border-white/10 flex items-center justify-center">
+                  <img
+                    src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+                    data-zarya-src="stag_emblem"
+                    alt="Official ZARYA 4K Royal Stag Emblem"
+                    class="w-14 h-auto object-contain emblem-4k-crisp"
+                  />
+                </div>
+                <div>
+                  <p class="text-[10px] font-sans uppercase tracking-wide-caps text-gold">The Sovereign Crest</p>
+                  <h3 class="font-serif text-xl text-bone mt-0.5">The Royal Stag Emblem</h3>
+                  <p class="text-xs text-mineral font-sans leading-relaxed mt-1">
+                    An enduring mark of quiet sovereignty, rarity, and uncompromising artistry struck onto every collector flacon.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-6 space-y-6">
+              <div>
+                <p class="text-[11px] font-sans uppercase tracking-wide-caps text-gold">The House of Zarya</p>
+                <h2 class="font-serif text-3xl sm:text-5xl text-bone font-normal mt-2 leading-tight">
+                  Sovereign Craft, Rare Concentration &amp; Enduring Presence.
+                </h2>
+              </div>
+
+              <p class="text-sm text-bone-muted leading-relaxed font-sans">
+                Founded on the conviction that true luxury lies in rarity and restraint, the House of ZARYA approaches haute parfumerie as an art of permanence. Where conventional fragrance is engineered for volume, every ZARYA creation is composed in strictly limited allocations at extraordinary extrait concentrations—up to thirty-two percent pure perfume oil—for a remarkably deep, enveloping sillage.
+              </p>
+
+              <p class="text-sm text-mineral leading-relaxed font-sans">
+                Each collector flacon is sculpted from hand-polished optical crystal and sealed with a precision-engraved solid metal stopper bearing the ZARYA Royal Stag, uniting olfactory distinction with heirloom permanence.
+              </p>
+
+              <div class="pt-4 flex flex-wrap items-center gap-4">
+                <button
+                  type="button"
+                  onclick="navigateTo('house')"
+                  class="px-7 py-3.5 bg-bone text-obsidian hover:bg-gold transition-colors text-xs font-sans uppercase tracking-wide-caps font-medium"
+                >
+                  Read The House Chronicle &nbsp;→
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 06. PERFUME DISCOVERY SET CURATOR AT THE END OF THE MAIN PAGE -->
+      <section id="home-scent-journey" class="py-20 sm:py-28 bg-obsidian-card text-bone border-b border-white/10">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+
+            <div class="lg:col-span-6 space-y-4">
+              <p class="text-[10px] font-sans uppercase tracking-wide-caps text-gold">Bespoke Collector Coffrets · 10 ml Atomizers</p>
+              <h2 class="font-serif text-3xl sm:text-5xl text-bone font-normal leading-tight">
+                The Perfume Discovery Set
+              </h2>
+              <p class="text-xs sm:text-sm text-bone-muted font-sans leading-relaxed">
+                Experience the ZARYA collection in our bespoke travel coffrets. Choose a <span class="text-bone">Set of 6 × 10 ml</span> or a <span class="text-bone">Set of 3 × 10 ml</span> inside our dedicated Discovery Set submenu.
+              </p>
+              <div class="pt-2 flex flex-wrap gap-3">
+                <button type="button" onclick="openDiscoverySubmenu(6)" class="px-7 py-3.5 bg-bone text-obsidian hover:bg-gold transition-colors text-xs font-sans uppercase tracking-wide-caps font-medium">
+                  Select Set of 6 &nbsp;→
+                </button>
+                <button type="button" onclick="openDiscoverySubmenu(3)" class="px-6 py-3.5 border border-white/20 text-bone hover:border-gold hover:text-gold transition-colors text-xs font-sans uppercase tracking-wide-caps">
+                  Select Set of 3 &nbsp;→
+                </button>
+              </div>
+            </div>
+
+            <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <button type="button" onclick="openDiscoverySubmenu(6)" class="group text-left bg-obsidian border border-white/10 hover:border-gold transition-all p-4 space-y-3 focus:outline-none">
+                <div class="overflow-hidden border border-white/5">
+                  <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-zarya-src="discovery_coffret" alt="Perfume Discovery Set of 6 × 10 ml" class="w-full aspect-[16/9] object-cover group-hover:scale-105 transition-transform duration-500" />
+                </div>
+                <div class="flex items-baseline justify-between gap-2">
+                  <span class="font-serif text-xl text-bone group-hover:text-gold transition-colors">Set of 6 × 10 ml</span>
+                  <span class="text-[10px] font-sans uppercase tracking-wide-caps text-gold">Curate →</span>
+                </div>
+                <p class="text-[11px] font-sans text-mineral leading-relaxed">Six 10 ml atomizers of your choice in the presentation coffret.</p>
+              </button>
+
+              <button type="button" onclick="openDiscoverySubmenu(3)" class="group text-left bg-obsidian border border-white/10 hover:border-gold transition-all p-4 space-y-3 focus:outline-none">
+                <div class="overflow-hidden border border-white/5">
+                  <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-zarya-src="discovery_set_3" alt="Perfume Discovery Set of 3 × 10 ml" class="w-full aspect-[16/9] object-cover group-hover:scale-105 transition-transform duration-500" />
+                </div>
+                <div class="flex items-baseline justify-between gap-2">
+                  <span class="font-serif text-xl text-bone group-hover:text-gold transition-colors">Set of 3 × 10 ml</span>
+                  <span class="text-[10px] font-sans uppercase tracking-wide-caps text-gold">Curate →</span>
+                </div>
+                <p class="text-[11px] font-sans text-mineral leading-relaxed">Three 10 ml atomizers of your choice in the presentation coffret.</p>
+              </button>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- VIEW 2: DEDICATED FRAGRANCES CATALOGUE PAGE (Current Collection)    -->
+    <!-- =================================================================== -->
+    <div id="view-fragrances" class="app-view hidden">
+      <section class="py-16 sm:py-24 bg-obsidian text-bone min-h-[80vh] border-b border-white/10">
+        <div class="max-w-5xl mx-auto px-6 sm:px-8">
+          <div class="pb-8 border-b border-white/10">
+            <p class="text-[10px] font-sans uppercase tracking-wide-caps text-gold">The Complete Collection · 12 Fragrances</p>
+            <h1 class="font-serif text-4xl sm:text-6xl text-bone font-normal mt-2">Shop the Collection</h1>
+          </div>
+
+          <div id="recently-viewed-bar" class="hidden my-6 p-4 bg-obsidian-card border border-white/10 flex flex-wrap items-center justify-between gap-4">
+            <div class="flex items-center space-x-3">
+              <span class="text-[10px] font-sans uppercase tracking-wide-caps text-mineral">Recently Explored:</span>
+              <div id="recently-viewed-list" class="flex flex-wrap gap-2"></div>
+            </div>
+          </div>
+
+          <div id="fragrance-catalogue-grid" class="mt-8"></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- VIEW 3: DEDICATED PERFUME SUBMENU (MFK-Style Left Vertical Gallery) -->
+    <!-- =================================================================== -->
+    <div id="view-product" class="app-view hidden">
+      <section id="prod-section" class="pb-16 sm:pb-24 bg-obsidian text-bone min-h-[85vh] border-b border-white/10 transition-colors duration-500">
+
+        <!-- Top Switcher Bar -->
+        <div class="max-w-6xl mx-auto px-5 sm:px-8 pt-6 pb-4 flex flex-wrap items-center justify-between gap-4 border-b border-white/10">
+          <button type="button" onclick="navigateTo('fragrances')" class="text-xs font-sans uppercase tracking-wide-caps text-mineral hover:text-bone flex items-center space-x-2"><span>← Back to the Collection</span></button>
+          <div id="prod-switch-tabs" class="flex gap-2 overflow-x-auto max-w-full pb-1" role="tablist" aria-label="Switch Fragrance"></div>
+        </div>
+
+        <!-- Full-Bleed MFK Square Stage: Photo Fills 100% of Frame Edge-to-Edge (Zero Gap, Zero Blur, Bottle at MFK Scale) -->
+        <div id="prod-stage-wrap" class="relative w-full max-w-[580px] mx-auto aspect-square overflow-hidden select-none">
+
+          <!-- Left Vertical Thumbnail Stack Overlaid Directly on Left of Full-Bleed Stage (MFK Style) -->
+          <div id="prod-gallery" class="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 z-20 flex flex-col gap-2 sm:gap-2.5" aria-label="Product angles"></div>
+
+          <!-- Full-Bleed 1:1 Photograph Filling 100% of the Stage Frame -->
+          <img id="prod-page-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="ZARYA fragrance bottle" width="960" height="960" onclick="zoomActiveProductImage()" class="w-full h-full object-cover block cursor-zoom-in transition-opacity duration-300" />
+
+          <!-- Bottom-Right Magnifier Button Overlaid Directly on Bottom-Right of Stage (MFK Style) -->
+          <button type="button" onclick="zoomActiveProductImage()" class="absolute bottom-3.5 right-3.5 sm:bottom-5 sm:right-5 z-20 w-10 h-10 sm:w-11 sm:h-11 bg-white/95 text-obsidian shadow-md flex items-center justify-center hover:bg-gold transition-colors focus:outline-none" aria-label="Zoom fragrance image">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+              <circle cx="11" cy="11" r="7" />
+              <path stroke-linecap="round" d="M20 20l-3.5-3.5M11 8v6M8 11h6" />
+            </svg>
+          </button>
+
+        </div>
+
+        <!-- Product Identity, MFK-Style Volume + Add to Cart Bar, and Dossier Details -->
+        <div class="max-w-4xl mx-auto px-5 sm:px-8 pt-6 sm:pt-8 space-y-8">
+
+          <!-- Category underline + Title + Wishlist Icon -->
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <button type="button" onclick="navigateTo('fragrances')" class="text-xs font-sans text-mineral hover:text-bone border-b border-mineral/60 pb-1">Fragrances</button>
+              <p id="prod-page-code" class="text-[10px] font-sans uppercase tracking-wide-caps text-gold"></p>
+            </div>
+
+            <div class="relative flex items-center justify-center py-2">
+              <h1 id="prod-page-title" class="font-serif text-3xl sm:text-5xl text-bone font-normal tracking-wide text-center"></h1>
+              <button id="prod-wishlist-btn" type="button" onclick="toggleWishlistCurrent()" class="absolute right-0 p-2 text-mineral hover:text-gold transition-colors" aria-label="Save to wishlist" aria-pressed="false">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 20.25s-7.5-4.35-7.5-10.125A4.125 4.125 0 0112 7.5a4.125 4.125 0 017.5 2.625C19.5 15.9 12 20.25 12 20.25z" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Atmosphere Mood Tagline -->
+          <p id="prod-vibe-tagline" class="text-center font-serif italic text-sm sm:text-base text-bone-muted -mt-3"></p>
+          <p id="prod-fragrance-description" class="mx-auto max-w-xl text-center text-sm sm:text-base font-sans font-light leading-relaxed text-mineral mb-6"></p>
+
+          <!-- MFK-Inspired Split Bar: [ Bottle Icon + Volume Dropdown | ADD TO CART • ₹Price ] -->
+          <div id="prod-purchase-card" class="border border-white/15 bg-obsidian-card transition-colors duration-500">
+            <div class="grid grid-cols-12 items-stretch">
+              <div class="col-span-5 sm:col-span-4 bg-bone text-obsidian px-3.5 sm:px-5 py-3.5 flex items-center justify-between gap-2">
+                <div class="flex items-center gap-2.5 min-w-0">
+                  <svg class="w-4 h-5 flex-shrink-0 text-obsidian/80" viewBox="0 0 16 22" fill="none" stroke="currentColor" stroke-width="1.3">
+                    <rect x="6" y="1" width="4" height="3" />
+                    <path d="M7 4h2v2H7z" />
+                    <rect x="3" y="6" width="10" height="14" rx="1" />
+                  </svg>
+                  <label for="prod-size-select" class="sr-only">Select Bottle Volume</label>
+                  <select id="prod-size-select" onchange="selectProductSize(this.value)" class="bg-transparent text-xs sm:text-sm font-sans text-obsidian font-medium focus:outline-none cursor-pointer pr-2">
+                    <option value="100">100ml</option>
+                    <option value="50">50ml</option>
+                  </select>
+                </div>
+                <svg class="w-4 h-4 text-obsidian/70 pointer-events-none flex-shrink-0" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                </svg>
+              </div>
+              <button id="prod-page-add-btn" type="button" onclick="addCurrentProductToBag()" class="col-span-7 sm:col-span-8 bg-[#434247] hover:bg-gold hover:text-obsidian text-bone px-4 sm:px-8 py-4 text-xs sm:text-sm font-sans uppercase tracking-wide-caps font-medium transition-colors flex items-center justify-center text-center"></button>
+            </div>
+
+            <!-- Interactive Size & Price Cards (Submenu Only) -->
+            <div class="p-5 sm:p-6 border-t border-white/10">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <p class="text-[10px] uppercase tracking-wide-caps text-gold font-sans">Available Flacon Volumes</p>
+                <button type="button" onclick="inquireCurrentStudy()" class="text-[11px] font-sans uppercase tracking-wide-caps text-mineral hover:text-bone underline underline-offset-4">Private Client Enquiry</button>
+              </div>
+              <div id="prod-size-options" class="mt-3.5 grid grid-cols-2 gap-3"></div>
+            </div>
+          </div>
+
+          <!-- Formulation & Structured Olfactory Pyramid (Top, Heart, Base Notes) -->
+          <div class="space-y-6">
+            <div id="prod-formulation-card" class="bg-obsidian-card border border-white/10 p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 transition-colors duration-500">
+              <div>
+                <p id="prod-conc-label" class="text-[10px] uppercase tracking-wide-caps text-gold font-sans">Concentration &amp; Edition</p>
+                <p id="prod-page-formulation" class="mt-2 font-serif text-2xl text-bone"></p>
+              </div>
+              <span class="text-xs font-sans uppercase tracking-wide-caps text-mineral">100 ml &amp; 50 ml Flacons</span>
+            </div>
+
+            <div id="prod-notes-card" class="bg-obsidian-card border border-white/10 p-6 sm:p-8 transition-colors duration-500">
+              <p id="prod-notes-label" class="text-[10px] uppercase tracking-wide-caps text-gold font-sans">Olfactory Architecture — Fragrance Notes</p>
+              <div id="prod-page-notes" class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8"></div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- VIEW 4: DEDICATED PERFUME DISCOVERY SET SUBMENU (Set of 6 & Set of 3)-->
+    <!-- =================================================================== -->
+    <div id="view-journey" class="app-view hidden">
+      <section class="pb-16 sm:pb-24 bg-obsidian text-bone border-b border-white/10 min-h-[85vh]">
+
+        <!-- Top Switcher Bar -->
+        <div class="max-w-5xl mx-auto px-5 sm:px-8 pt-6 pb-4 flex flex-wrap items-center justify-between gap-3 border-b border-white/10">
+          <button type="button" onclick="navigateTo('home')" class="text-xs font-sans uppercase tracking-wide-caps text-mineral hover:text-bone flex items-center space-x-2"><span>← Back to the Collection</span></button>
+          <div class="flex flex-wrap gap-2" role="tablist" aria-label="Select Discovery Set Size">
+            <button type="button" onclick="selectDiscoveryTier(6)" data-disc-tab="6" class="disc-tier-tab px-3 py-1.5 text-[10px] font-sans uppercase tracking-wide-caps bg-bone text-obsidian font-medium">Set of 6 · ₹5,500</button>
+            <button type="button" onclick="selectDiscoveryTier(3)" data-disc-tab="3" class="disc-tier-tab px-3 py-1.5 text-[10px] font-sans uppercase tracking-wide-caps border border-white/15 text-mineral hover:text-bone">Set of 3 · ₹3,750</button>
+          </div>
+        </div>
+
+        <!-- MFK-Style Visual Stage for Discovery Set (Left Thumbnails: Set of 6 Photo & Set of 3 Photo + Bottom-Right Zoom) -->
+        <div class="relative w-full max-w-4xl mx-auto aspect-[16/10] sm:aspect-[16/9] overflow-hidden select-none bg-obsidian-card border-b border-white/10">
+
+          <!-- Left Vertical Thumbnails (6-Vial Coffret & 3-Vial Coffret) -->
+          <div class="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 z-20 flex flex-col gap-2.5">
+            <button id="disc-thumb-6" type="button" onclick="selectDiscoveryTier(6)" aria-current="true" class="prod-thumb-btn w-12 h-12 sm:w-14 sm:h-14 overflow-hidden border border-black/20 bg-white/80 focus:outline-none" aria-label="View Set of 6 photograph">
+              <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-zarya-src="discovery_coffret" alt="Set of 6 × 10 ml" class="w-full h-full object-cover block" />
+            </button>
+            <button id="disc-thumb-3" type="button" onclick="selectDiscoveryTier(3)" aria-current="false" class="prod-thumb-btn w-12 h-12 sm:w-14 sm:h-14 overflow-hidden border border-black/20 bg-white/80 focus:outline-none" aria-label="View Set of 3 photograph">
+              <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-zarya-src="discovery_set_3" alt="Set of 3 × 10 ml" class="w-full h-full object-cover block" />
+            </button>
+          </div>
+
+          <!-- Full-Bleed Active Discovery Set Photograph -->
+          <img id="disc-stage-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-zarya-src="discovery_coffret" alt="ZARYA Perfume Discovery Set" onclick="zoomDiscoveryImage()" class="w-full h-full object-cover block cursor-zoom-in transition-opacity duration-300" />
+
+          <!-- Bottom-Right Zoom Button -->
+          <button type="button" onclick="zoomDiscoveryImage()" class="absolute bottom-3.5 right-3.5 sm:bottom-5 sm:right-5 z-20 w-10 h-10 sm:w-11 sm:h-11 bg-white/95 text-obsidian shadow-md flex items-center justify-center hover:bg-gold transition-colors focus:outline-none" aria-label="Zoom Discovery Set image">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+              <circle cx="11" cy="11" r="7" />
+              <path stroke-linecap="round" d="M20 20l-3.5-3.5M11 8v6M8 11h6" />
+            </svg>
+          </button>
+
+        </div>
+
+        <!-- Discovery Set Details, Framed Tier Cards, and Contained Vial Selector -->
+        <div class="max-w-4xl mx-auto px-5 sm:px-8 pt-6 sm:pt-8 space-y-8">
+
+          <!-- Header Identity -->
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <button type="button" onclick="navigateTo('fragrances')" class="text-xs font-sans text-mineral hover:text-bone border-b border-mineral/60 pb-1">Fragrances</button>
+              <span id="disc-tier-code" class="text-[10px] font-sans uppercase tracking-wide-caps text-gold">Bespoke Coffret · 6 × 10 ml Atomizers</span>
+            </div>
+            <h1 class="font-serif text-3xl sm:text-5xl text-bone font-normal tracking-wide text-center pt-1">Perfume Discovery Set</h1>
+            <p class="text-xs sm:text-sm text-bone-muted font-sans leading-relaxed text-center max-w-2xl mx-auto">
+              Each 10 ml heavy-glass travel atomizer is filled with our signature high-concentration extraits and presented in an archival cotton coffret with blind-debossed blotter strips.
+            </p>
+          </div>
+
+          <!-- 1. Framed Edition & Pricing Cards (Cleanly Contained Inside Box) -->
+          <div class="bg-obsidian-card border border-white/15 p-4 sm:p-6 space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] font-sans uppercase tracking-wide-caps text-gold">01. Select Coffret Edition</span>
+              <span class="text-[10px] font-sans uppercase tracking-wide-caps text-mineral">10 ml Travel Sprays</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <button type="button" id="disc-card-6" onclick="selectDiscoveryTier(6)" aria-pressed="true" class="size-opt text-left p-4 border border-white/15 hover:border-gold transition-all flex sm:flex-col justify-between items-baseline sm:items-start gap-2">
+                <div>
+                  <span class="block text-[10px] font-sans uppercase tracking-wide-caps text-gold">Set of 6 × 10 ml</span>
+                  <span class="block text-[11px] font-sans text-mineral mt-0.5">Collector Coffret</span>
+                </div>
+                <span class="font-serif text-2xl sm:text-3xl text-bone sm:mt-2">₹5,500</span>
+              </button>
+
+              <button type="button" id="disc-card-3" onclick="selectDiscoveryTier(3)" aria-pressed="false" class="size-opt text-left p-4 border border-white/15 hover:border-gold transition-all flex sm:flex-col justify-between items-baseline sm:items-start gap-2">
+                <div>
+                  <span class="block text-[10px] font-sans uppercase tracking-wide-caps text-mineral">Set of 3 × 10 ml</span>
+                  <span class="block text-[11px] font-sans text-mineral mt-0.5">Trio Coffret</span>
+                </div>
+                <span class="font-serif text-2xl sm:text-3xl text-bone sm:mt-2">₹3,750</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- 2. Contained Vial Selection Builder (Zero Overflow, Clean Stepper Rows + MFK Add to Cart Bar) -->
+          <div class="bg-obsidian-card border border-white/15 overflow-hidden">
+            <div class="p-4 sm:p-6 border-b border-white/10 flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <span class="text-[10px] font-sans uppercase tracking-wide-caps text-gold block">02. Compose Your Selection</span>
+                <p id="disc-builder-subtitle" class="text-xs font-sans text-mineral mt-0.5">Choose how many 10 ml sprays of each fragrance to include in your Set of 6:</p>
+              </div>
+              <span id="disc-slot-counter" class="px-3 py-1 bg-obsidian border border-gold/40 text-[11px] font-sans text-gold uppercase tracking-wide-caps">6 / 6 Selected</span>
+            </div>
+
+            <!-- 3 Contained Fragrance Stepper Rows -->
+            <div id="disc-fragrance-rows" class="divide-y divide-white/10 px-4 sm:px-6"></div>
+
+            <!-- MFK-Style Split Purchase Bar -->
+            <div class="grid grid-cols-12 items-stretch border-t border-white/15">
+              <div class="col-span-5 sm:col-span-4 bg-bone text-obsidian px-3.5 sm:px-5 py-4 flex items-center justify-between gap-2">
+                <div class="flex items-center gap-2 min-w-0">
+                  <svg class="w-4 h-5 flex-shrink-0 text-obsidian/80" viewBox="0 0 16 22" fill="none" stroke="currentColor" stroke-width="1.3">
+                    <rect x="6" y="1" width="4" height="3" />
+                    <path d="M7 4h2v2H7z" />
+                    <rect x="3" y="6" width="10" height="14" rx="1" />
+                  </svg>
+                  <span id="disc-bar-size-label" class="text-xs sm:text-sm font-sans text-obsidian font-medium truncate">6 × 10ml</span>
+                </div>
+              </div>
+              <button id="disc-add-bag-btn" type="button" onclick="addDiscoverySelectionToBag()" class="col-span-7 sm:col-span-8 bg-[#434247] hover:bg-gold hover:text-obsidian text-bone px-4 sm:px-8 py-4 text-xs sm:text-sm font-sans uppercase tracking-wide-caps font-medium transition-colors flex items-center justify-center text-center">
+                ADD TO CART &nbsp;•&nbsp; ₹5,500.00
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </section>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- VIEW 5: DEDICATED THE HOUSE & CHRONICLE PAGE                        -->
+    <!-- =================================================================== -->
+    <div id="view-house" class="app-view hidden">
+      <section class="py-16 sm:py-24 bg-obsidian-card text-bone border-b border-white/10">
+        <div class="max-w-6xl mx-auto px-6 sm:px-8 space-y-16">
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-6 space-y-6">
+              <div class="border border-white/15 bg-obsidian p-3">
+                <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-zarya-src="craft_macro" alt="ZARYA brushed antique brass cap engraved with the left-facing Royal Stag beside blind-debossed ZARYA stationery" class="w-full aspect-[4/3] object-cover" />
+              </div>
+              <div class="bg-obsidian border border-gold/30 p-6 flex items-center gap-6">
+                <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-zarya-src="stag_emblem" alt="4K Royal Stag" class="w-20 h-auto object-contain emblem-4k-crisp" />
+                <div>
+                  <p class="text-[10px] font-sans uppercase tracking-wide-caps text-gold">The Sovereign Emblem</p>
+                  <h2 class="font-serif text-2xl text-bone mt-0.5">The Royal Stag</h2>
+                  <p class="text-xs text-mineral font-sans leading-relaxed mt-1">
+                    An enduring symbol of quiet majesty, solitude, and uncompromising standards—struck in relief on every ZARYA collector flacon.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-6 space-y-6">
+              <p class="text-[11px] font-sans uppercase tracking-wide-caps text-gold">The House Chronicle</p>
+              <h1 class="font-serif text-4xl sm:text-5xl text-bone font-normal leading-tight">
+                House of Zarya Industries
+              </h1>
+              <p class="text-sm text-bone-muted font-sans leading-relaxed">
+                ZARYA was founded for collectors who seek rarity over ubiquity. Guided by the solitary poise of the Royal Stag, the House creates haute parfumerie of extraordinary concentration, uncompromising provenance, and timeless restraint—conceived not for passing seasons, but to become an unmistakable personal signature.
+              </p>
+
+              <div class="space-y-6 border-l border-gold/40 pl-6 text-xs text-mineral font-sans">
+                <div>
+                  <h3 class="font-serif text-xl text-bone">01. Extraordinary Extrait Concentrations (22% – 32%)</h3>
+                  <p class="mt-1.5 leading-relaxed">
+                    Every ZARYA creation is formulated far above conventional perfumery standards. This singular density of pure perfume oils commands an intimate, enveloping sillage that unfolds across the skin from morning into the late hours.
+                  </p>
+                </div>
+                <div>
+                  <h3 class="font-serif text-xl text-bone">02. Dark-Vault Maturation &amp; Olfactory Depth</h3>
+                  <p class="mt-1.5 leading-relaxed">
+                    Before a single flacon is sealed, each batch rests undisturbed in complete darkness inside temperature-controlled vaults, achieving a seamless, velvet depth that accelerated modern production can never replicate.
+                  </p>
+                </div>
+                <div>
+                  <h3 class="font-serif text-xl text-bone">03. Hand-Finished Collector Flacons &amp; Limited Allocations</h3>
+                  <p class="mt-1.5 leading-relaxed">
+                    Presented in heavyweight, custom-chamfered optical crystal and crowned with a precision-engraved solid metal stopper, every ZARYA flacon is finished by hand and released in strictly limited allocations from our House in Mumbai for private clients worldwide.
+                  </p>
+                </div>
+              </div>
+
+              <div class="pt-4">
+                <button type="button" onclick="navigateTo('fragrances')" class="px-8 py-3.5 bg-bone text-obsidian text-xs font-sans uppercase tracking-wide-caps font-medium hover:bg-gold transition-colors">
+                  Explore the Current Collection &nbsp;→
+                </button>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </section>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- VIEW 7: DEDICATED CLIENT SERVICES & CORPORATE OFFICE PAGE           -->
+    <!-- =================================================================== -->
+    <div id="view-client-services" class="app-view hidden">
+      <section class="py-16 sm:py-24 bg-obsidian text-bone border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6 sm:px-8">
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+
+            <!-- Left 5 Cols -->
+            <div class="lg:col-span-5 space-y-6">
+              <div>
+                <p class="text-[11px] font-sans uppercase tracking-wide-caps text-gold">05 / Client Services</p>
+                <h1 class="font-serif text-4xl sm:text-5xl text-bone font-normal mt-2">
+                  Client &amp; Trade Correspondence
+                </h1>
+              </div>
+
+              <p class="text-xs sm:text-sm text-mineral font-sans leading-relaxed">
+                Our Client Desk assists with private collection allocations, bespoke gifting requests, and authorized retail or press enquiries.
+              </p>
+
+              <div class="bg-obsidian-card border border-white/10 p-6 space-y-4">
+                <div class="flex items-center space-x-3.5">
+                  <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-zarya-src="stag_emblem" alt="ZARYA Stag Emblem" class="w-9 h-auto object-contain emblem-4k-crisp" />
+                  <div>
+                    <span class="text-[10px] font-sans uppercase tracking-wide-caps text-gold block">Registered Corporate Office</span>
+                    <p class="font-serif text-xl text-bone">House of Zarya Industries — The House of ZARYA</p>
+                  </div>
+                </div>
+                <div class="pt-3 border-t border-white/10 space-y-2 text-xs font-sans text-mineral">
+                  <div>
+                    <button id="cs-contact-toggle" type="button" onclick="toggleContactSubmenu('cs')" aria-expanded="false" class="w-full py-2 px-3 bg-obsidian border border-white/15 hover:border-gold flex items-center justify-between text-left transition-colors">
+                      <span class="text-[10px] font-sans uppercase tracking-wide-caps text-gold">Contact Us (Reveal Email)</span>
+                      <span id="cs-contact-icon" class="text-xs text-bone">+</span>
+                    </button>
+                    <div id="cs-contact-panel" class="hidden mt-2 p-3 bg-obsidian border border-gold/40 flex items-center justify-between gap-2">
+                      <a href="mailto:zaryaindustries@gmail.com" class="text-xs text-bone hover:text-gold underline underline-offset-4 break-all">zaryaindustries@gmail.com</a>
+                      <button type="button" onclick="copyHouseEmail()" class="text-[10px] uppercase tracking-wide-caps text-gold hover:text-bone">Copy</button>
+                    </div>
+                  </div>
+                  <div class="flex justify-between">
+                    <span>Direct Enquiries:</span>
+                    <span class="text-bone">Private Client, Retail &amp; Press</span>
+                  </div>
+                  <div class="flex justify-between">
+                    <span>Response Commitment:</span>
+                    <span class="text-bone">Within 24 Business Hours</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right 7 Cols: Correspondence Form -->
+            <div class="lg:col-span-7 bg-obsidian-card border border-white/10 p-6 sm:p-9">
+              <h2 class="font-serif text-2xl text-bone mb-6">Direct Correspondence</h2>
+
+              <form id="inquiry-form" onsubmit="handleInquirySubmit(event)" class="space-y-4 text-xs font-sans">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="inq-name" class="block text-mineral uppercase tracking-wide-caps text-[10px] mb-1.5">Full Name</label>
+                    <input id="inq-name" type="text" required placeholder="Your name" class="w-full bg-obsidian border border-white/15 focus:border-gold px-4 py-3 text-bone focus:outline-none transition-colors" />
+                  </div>
+                  <div>
+                    <label for="inq-email" class="block text-mineral uppercase tracking-wide-caps text-[10px] mb-1.5">Email Address</label>
+                    <input id="inq-email" type="email" required placeholder="client@domain.com" class="w-full bg-obsidian border border-white/15 focus:border-gold px-4 py-3 text-bone focus:outline-none transition-colors" />
+                  </div>
+                </div>
+
+                <div>
+                  <label for="inq-interest" class="block text-mineral uppercase tracking-wide-caps text-[10px] mb-1.5">Subject / Fragrance Selection</label>
+                  <select id="inq-interest" class="w-full bg-obsidian border border-white/15 focus:border-gold px-4 py-3 text-bone focus:outline-none transition-colors">
+                    <option value="study-1">01. NEW SEDUCTION (Extrait de Parfum · 30% · 100 ml)</option>
+                    <option value="study-2">02. THE UNRESISTED (Eau de Parfum · 22% · 100 ml)</option>
+                    <option value="study-3">03. AFTER HOURS (Reserve Extrait · 32% · 100 ml)</option>
+                    <option value="journey-box5">Perfume Discovery Set — Set of 6 × 10 ml (₹5,500) / Set of 3 × 10 ml (₹3,750)</option>
+                    <option value="business">Retail Distribution, Press &amp; Corporate Enquiry</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="inq-note" class="block text-mineral uppercase tracking-wide-caps text-[10px] mb-1.5">Message</label>
+                  <textarea id="inq-note" rows="3" placeholder="Share your enquiry, preferred fragrance concentration, or business request..." class="w-full bg-obsidian border border-white/15 focus:border-gold px-4 py-3 text-bone focus:outline-none transition-colors"></textarea>
+                </div>
+
+                <button type="submit" class="px-9 py-3.5 bg-bone text-obsidian text-xs font-sans uppercase tracking-wide-caps font-medium hover:bg-gold transition-colors">
+                  Submit Enquiry
+                </button>
+              </form>
+
+              <div id="inquiry-success" class="hidden mt-4 p-5 border border-gold/40 bg-obsidian text-xs font-sans text-bone space-y-2">
+                <p class="text-gold uppercase tracking-wide-caps text-[10px]">Correspondence Recorded</p>
+                <p>Thank you. Your enquiry has been received by ZARYA Client Services and will be answered within 24 business hours.</p>
+                <button type="button" onclick="resetInquiryForm()" class="text-[11px] text-mineral hover:text-bone underline underline-offset-4 pt-1">Send another enquiry</button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- CLAUDE 3.1 + ZARYA EDITORIAL LUXURY FOOTER ("LETTERS FROM THE HOUSE") -->
+  <!-- ===================================================================== -->
+  <footer class="bg-obsidian-dark text-bone py-10 sm:py-14 border-t border-white/10">
+    <div class="max-w-5xl mx-auto px-6 sm:px-10 space-y-6">
+
+      <!-- Top Lockup & Compact Menu Links -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <button type="button" onclick="navigateTo('home')" class="flex items-center text-left group focus:outline-none" aria-label="ZARYA Home">
+          <img
+            src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+            data-zarya-src="stag_emblem"
+            alt="ZARYA Stag Emblem"
+            width="902"
+            height="1309"
+            class="h-14 sm:h-16 w-auto object-contain emblem-4k-crisp group-hover:scale-105 transition-transform duration-300"
+          />
+        </button>
+
+        <div class="space-y-2">
+          <!-- Primary View Quick Links (Tight, Cohesive Spacing) -->
+          <nav aria-label="Footer Page Navigation" class="flex flex-wrap items-center gap-x-4 gap-y-1.5 text-[11px] font-sans uppercase tracking-[0.14em] text-bone/85">
+            <button type="button" onclick="navigateTo('fragrances')" class="hover:text-gold transition-colors">Fragrances</button>
+            <span class="text-white/20">·</span>
+            <button type="button" onclick="navigateTo('journey')" class="hover:text-gold transition-colors">Perfume Discovery Set</button>
+            <span class="text-white/20">·</span>
+            <button type="button" onclick="navigateTo('house')" class="hover:text-gold transition-colors">The House</button>
+          </nav>
+
+          <!-- Utility Row -->
+          <div class="flex flex-wrap items-center gap-x-4 gap-y-1.5 text-[10px] font-sans uppercase tracking-[0.14em] text-mineral">
+            <button type="button" onclick="navigateTo('client-services')" class="hover:text-bone transition-colors">Client Services</button>
+            <span class="text-white/15">·</span>
+            <button type="button" onclick="openCookieModal('privacy')" class="hover:text-bone transition-colors">Privacy &amp; Cookies</button>
+            <span class="text-white/15">·</span>
+            <button type="button" onclick="openCookieModal('settings')" class="hover:text-bone transition-colors">Cookie Settings</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Claude 3.1 "LETTERS FROM THE HOUSE" Block -->
+      <div class="max-w-xl space-y-4 pt-2">
+        <p class="text-[11px] font-sans uppercase tracking-[0.24em] text-gold">
+          Letters From The House
+        </p>
+        <p class="text-xs sm:text-sm font-sans text-bone-muted leading-relaxed">
+          Occasional news of launches and the house. No offers or early access are promised.
+        </p>
+
+        <form id="newsletter-form" onsubmit="handleNewsletterSubmit(event)" class="space-y-4 pt-1">
+          <div class="flex flex-col sm:flex-row gap-2.5">
+            <label for="newsletter-email" class="sr-only">Email address</label>
+            <input
+              id="newsletter-email"
+              type="email"
+              required
+              placeholder="Email address"
+              class="flex-1 bg-obsidian border border-white/15 focus:border-gold px-4 py-3 text-sm text-bone placeholder:text-mineral/60 focus:outline-none transition-colors"
+            />
+            <button
+              type="submit"
+              class="px-8 py-3 border border-gold text-gold hover:bg-gold hover:text-obsidian text-xs font-sans uppercase tracking-[0.2em] transition-colors"
+            >
+              Subscribe
+            </button>
+          </div>
+
+          <label class="flex items-start space-x-3 cursor-pointer text-xs text-mineral leading-relaxed select-none">
+            <input
+              id="newsletter-consent"
+              type="checkbox"
+              required
+              class="mt-1 w-4 h-4 accent-[#C5A059] bg-obsidian border-white/25 rounded cursor-pointer"
+            />
+            <span>
+              I agree to receive emails from ZARYA and have read the
+              <button type="button" onclick="openCookieModal('privacy')" class="text-gold underline underline-offset-4 hover:text-gold-light">privacy notice</button>.
+              I can unsubscribe at any time.
+            </span>
+          </label>
+        </form>
+
+        <!-- Status Notice Box (Hidden by default; shown upon subscription) -->
+        <div id="newsletter-status-box" class="hidden border border-gold/50 bg-obsidian px-4 py-3 text-xs font-sans text-gold"></div>
+      </div>
+
+      <!-- Contact Us Submenu Towards the End of the Page (Email Revealed Upon Clicking) -->
+      <div class="pt-6 border-t border-white/10 grid grid-cols-1 sm:grid-cols-2 gap-6 items-start">
+        <div class="max-w-sm">
+          <button
+            id="footer-contact-toggle"
+            type="button"
+            onclick="toggleContactSubmenu('footer')"
+            aria-expanded="false"
+            class="w-full py-3 px-4 bg-obsidian border border-white/15 hover:border-gold flex items-center justify-between text-left transition-colors focus:outline-none"
+          >
+            <span class="text-[11px] font-sans uppercase tracking-[0.22em] text-gold">Contact Us</span>
+            <span id="footer-contact-icon" class="text-sm font-sans text-bone leading-none">+</span>
+          </button>
+
+          <div id="footer-contact-panel" class="hidden mt-2 p-4 bg-obsidian border border-gold/40 space-y-2.5">
+            <p class="text-[10px] font-sans uppercase tracking-wide-caps text-mineral">Official House Correspondence</p>
+            <a href="mailto:zaryaindustries@gmail.com" class="block font-serif text-lg text-bone hover:text-gold underline underline-offset-4 break-all transition-colors">
+              zaryaindustries@gmail.com
+            </a>
+            <div class="pt-1 flex items-center gap-4 text-[10px] font-sans uppercase tracking-wide-caps">
+              <button type="button" onclick="copyHouseEmail()" class="text-gold hover:text-bone transition-colors">Copy Email</button>
+              <span class="text-white/20">·</span>
+              <button type="button" onclick="navigateTo('client-services')" class="text-mineral hover:text-bone transition-colors">Enquiry Form →</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="space-y-2 sm:text-right text-[11px] font-sans text-mineral uppercase tracking-[0.12em] sm:pt-2">
+          <p>© 2026 HOUSE OF ZARYA INDUSTRIES. ALL RIGHTS RESERVED.</p>
+          <p>REGISTERED OFFICE: MUMBAI, INDIA</p>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL: PRIVACY NOTICE & COOKIE SETTINGS                               -->
+  <!-- ===================================================================== -->
+  <div id="cookie-modal" class="fixed inset-0 z-50 bg-obsidian/95 backdrop-blur-xl flex items-center justify-center p-4 sm:p-8 hidden opacity-0 transition-opacity duration-300" role="dialog" aria-modal="true" aria-labelledby="cookie-modal-title">
+    <div class="bg-obsidian-card border border-white/15 max-w-lg w-full p-6 sm:p-8 relative space-y-6">
+      <button type="button" onclick="closeCookieModal()" class="absolute top-6 right-6 text-mineral hover:text-bone font-sans text-xs uppercase tracking-wide-caps">
+        Close ✕
+      </button>
+      <div>
+        <span class="text-[10px] font-sans uppercase tracking-wide-caps text-gold">Privacy &amp; Client Preferences</span>
+        <h3 id="cookie-modal-title" class="font-serif text-2xl text-bone font-normal mt-1">Privacy &amp; Cookie Settings</h3>
+      </div>
+      <div class="space-y-4 text-xs font-sans text-mineral border-y border-white/10 py-5">
+        <p class="leading-relaxed">
+          House of Zarya Industries respects client confidentiality. Personal correspondence and allocation enquiries are used solely to fulfill client requests and are never shared with third-party marketers.
+        </p>
+        <div class="flex items-start justify-between gap-4 pt-3 border-t border-white/10">
+          <div>
+            <p class="text-bone font-medium">Essential Site &amp; Bag Functionality</p>
+            <p class="mt-0.5">Required for navigation, shopping bag persistence, and client service enquiries.</p>
+          </div>
+          <span class="text-[10px] uppercase tracking-wide-caps text-gold">Always Active</span>
+        </div>
+        <div class="flex items-start justify-between gap-4 pt-3 border-t border-white/5">
+          <div>
+            <label for="cookie-memory-toggle" class="text-bone font-medium cursor-pointer">Olfactory Session Memory</label>
+            <p class="mt-0.5">Remembers your recently explored fragrances and consultation results during your visit.</p>
+          </div>
+          <input id="cookie-memory-toggle" type="checkbox" checked class="mt-1 accent-[#C5A059] w-4 h-4 cursor-pointer" />
+        </div>
+      </div>
+      <div class="flex justify-end gap-3">
+        <button type="button" onclick="saveCookiePreferences()" class="px-6 py-2.5 bg-bone text-obsidian text-xs font-sans uppercase tracking-wide-caps font-medium hover:bg-gold transition-colors">
+          Save Preferences
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT: MULTI-VIEW ROUTER, SHOPPING BAG, 4K ASSETS & 3D STUDIO    -->
+  <!-- ===================================================================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      // --- 0. Hydrate 4K & Optimized Embedded Assets Immediately ---
+      var ZARYA_ASSETS = {
+        stag_emblem: "/assets/images/stag_emblem.webp",
+        hero_stag: "/assets/images/hero_stag.webp",
+        trio_composition: "/assets/images/trio_composition.webp",
+        main_yellow: "/assets/images/main_yellow.webp",
+        main_red: "/assets/images/main_red.webp",
+        main_black: "/assets/images/main_black.webp",
+        y1: "/assets/images/y1.webp",
+        y2: "/assets/images/y2.webp",
+        y3: "/assets/images/y3.webp",
+        y4: "/assets/images/y4.webp",
+        r1: "/assets/images/r1.webp",
+        r2: "/assets/images/r2.webp",
+        r3: "/assets/images/r3.webp",
+        b1: "/assets/images/b1.webp",
+        b2: "/assets/images/b2.webp",
+        b3: "/assets/images/b3.webp",
+        b4: "/assets/images/b4.webp",
+        hero_landscape: "/assets/images/hero_landscape.webp",
+        discovery_set_3: "/assets/images/discovery_set_3.webp",
+        craft_macro: "/assets/images/craft_macro.webp",
+        discovery_coffret: "/assets/images/discovery_coffret.webp",
+        product_placeholder: "/assets/images/product-placeholder.svg",
+      };
+
+      document.querySelectorAll('[data-zarya-src]').forEach(function (el) {
+        var k = el.getAttribute('data-zarya-src');
+        if (ZARYA_ASSETS[k]) el.src = ZARYA_ASSETS[k];
+      });
+      document.querySelectorAll('[data-zarya-poster]').forEach(function (el) {
+        var k = el.getAttribute('data-zarya-poster');
+        if (ZARYA_ASSETS[k]) el.poster = ZARYA_ASSETS[k];
+      });
+
+      // --- Canonical multi-page URL router ---
+      var VALID_VIEWS = ['home', 'fragrances', 'product', 'journey', 'house', 'client-services'];
+      var currentView = 'home';
+      window.__zaryaRouteSyncing = false;
+
+      function zaryaPathFor(viewName) {
+        if (viewName === 'product') {
+          var product = FRAGRANCES[currentStudyIndex];
+          return product ? '/fragrance/' + encodeURIComponent(product.id) + '/' : '/fragrances/';
+        }
+        var routes = {
+          home: '/',
+          fragrances: '/fragrances/',
+          journey: '/journey/',
+          house: '/house/',
+          'client-services': '/client-services/'
+        };
+        return routes[viewName] || '/';
+      }
+
+      function zaryaSetPath(path) {
+        if (!path || path.charAt(0) !== '/') path = '/' + (path || '');
+        if (path.slice(-1) !== '/') path += '/';
+        if (window.location.pathname !== path || window.location.hash) {
+          window.history.pushState({ zaryaPath: path }, '', path);
+        }
+      }
+
+      function zaryaRenderRoute(route, fromHistory) {
+        route = route || window.location.pathname || '/';
+        var path = String(route);
+        if (path.indexOf('#') !== -1) path = path.slice(path.indexOf('#') + 1);
+        path = path.replace(/^#?\/?/, '').split('?')[0].replace(/\/+$/, '');
+        if (path.indexOf('fragrance/') === 0) {
+          var slug = decodeURIComponent(path.slice('fragrance/'.length));
+          var productIndex = FRAGRANCES.findIndex(function (f) { return f.id === slug; });
+          if (productIndex >= 0 && typeof window.openPerfumePage === 'function') {
+            window.openPerfumePage(productIndex, true);
+            return;
+          }
+          window.__zaryaRouteSyncing = true;
+          window.navigateTo('fragrances', true);
+          window.filterCatalogue('all');
+          window.__zaryaRouteSyncing = false;
+          return;
+        }
+        if (path === 'fragrances/men' || path === 'fragrances/women') {
+          var gender = path.slice('fragrances/'.length);
+          window.__zaryaRouteSyncing = true;
+          window.navigateTo('fragrances', true);
+          window.filterCatalogue(gender);
+          window.__zaryaRouteSyncing = false;
+          return;
+        }
+        if (path === 'fragrances') {
+          window.__zaryaRouteSyncing = true;
+          window.navigateTo('fragrances', true);
+          window.filterCatalogue('all');
+          window.__zaryaRouteSyncing = false;
+          return;
+        }
+        var view = path || 'home';
+        if (VALID_VIEWS.indexOf(view) === -1 || view === 'product') view = 'home';
+        window.navigateTo(view, true);
+      }
+
+      window.navigateTo = function (viewName, fromHistory) {
+        if (VALID_VIEWS.indexOf(viewName) === -1) viewName = 'home';
+        currentView = viewName;
+
+        document.querySelectorAll('.app-view').forEach(function (v) {
+          v.classList.add('hidden');
+        });
+        var targetView = document.getElementById('view-' + viewName);
+        if (targetView) targetView.classList.remove('hidden');
+
+        document.querySelectorAll('.nav-view-btn').forEach(function (btn) {
+          var navTarget = btn.getAttribute('data-nav-view');
+          var isActive = (navTarget === viewName) || (viewName === 'product' && navTarget === 'fragrances');
+          btn.classList.toggle('is-active', isActive);
+        });
+
+        if (!fromHistory && !window.__zaryaRouteSyncing) {
+          zaryaSetPath(zaryaPathFor(viewName));
+        }
+        window.closeNavDrawer();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      };
+
+      window.addEventListener('popstate', function () {
+        zaryaRenderRoute(window.location.pathname, true);
+      });
+      window.addEventListener('hashchange', function () {
+        if (window.__zaryaIgnoreHashChange) { window.__zaryaIgnoreHashChange = false; return; }
+        zaryaRenderRoute(window.location.hash || window.location.pathname, true);
+      });
+
+      // Navigation Drawer Controls
+      window.openNavDrawer = function () {
+        var backdrop = document.getElementById('nav-drawer-backdrop');
+        var drawer = document.getElementById('nav-drawer');
+        var trigger = document.getElementById('menu-drawer-toggle');
+        if (backdrop && drawer) {
+          if (trigger) trigger.setAttribute('aria-expanded', 'true');
+          backdrop.classList.remove('hidden');
+          setTimeout(function () {
+            backdrop.classList.remove('opacity-0');
+            drawer.classList.remove('-translate-x-full');
+          }, 10);
+        }
+      };
+
+      window.closeNavDrawer = function () {
+        var backdrop = document.getElementById('nav-drawer-backdrop');
+        var drawer = document.getElementById('nav-drawer');
+        var trigger = document.getElementById('menu-drawer-toggle');
+        if (trigger) trigger.setAttribute('aria-expanded', 'false');
+        if (backdrop && drawer) {
+          backdrop.classList.add('opacity-0');
+          drawer.classList.add('-translate-x-full');
+          setTimeout(function () {
+            backdrop.classList.add('hidden');
+          }, 300);
+        }
+      };
+
+      // --- 2. Fragrance Collection Data & Dedicated Product Page ---
+      var currentStudyIndex = 0;
+      var recentlyViewed = [];
+      var allowSessionMemory = true;
+
+      function inr(n) { return '₹' + Number(n).toLocaleString('en-IN'); }
+
+      var SIZES = [ { ml: 100, price: 6500 }, { ml: 50, price: 5000 } ];
+      var FRAGRANCES = [
+        {
+          id: 'new-seduction', name: 'NEW SEDUCTION', gender: 'men', code: 'Extrait de Parfum · 30%', formulation: 'Extrait de Parfum · 30%',
+          vibe: 'Fresh · Aromatic · Earthy', story: 'Bergamot and cardamom bring a crisp, peppered freshness, opening into cool iris, violet leaf and aromatic herbs. Vetiver, patchouli and sandalwood ground it in a calm, self-possessed confidence.', notesConfirmed: true,
+          pyramid: null, image: '/assets/images/new_seduction_01.jpg.jpg', tint: '#3a3220',
+          gallery: ['/assets/images/new_seduction_01.jpg.jpg', '/assets/images/new_seduction_02.jpg.jpg', '/assets/images/new_seduction_03.jpg.WEBP', '/assets/images/new_seduction_04.jpg.jpg', '/assets/images/new_seduction_05.jpg.jpg']
+        },
+        {
+          id: 'the-unresisted', name: 'THE UNRESISTED', gender: 'men', code: 'Eau de Parfum · 22%', formulation: 'Eau de Parfum · 22%',
+          vibe: 'Citrusy · Aromatic · Warm', story: 'Bright bergamot and citrus meet pink pepper before lavender, geranium and clary sage bring an aromatic clarity. Cedar, amberwood, tonka and musk soften the finish into effortless, warm assurance.', notesConfirmed: true,
+          pyramid: null, image: '/assets/images/the_unresisted_01.jpg.jpg', tint: '#3d0b10',
+          gallery: ['/assets/images/the_unresisted_01.jpg.jpg', '/assets/images/the_unresisted_02.jpg.jpg', '/assets/images/the_unresisted_03.jpg.PNG', '/assets/images/the_unresisted_04.jpg.jpg', '/assets/images/the_unresisted_05.jpg.jpg']
+        },
+        {
+          id: 'after-hours', name: 'AFTER HOURS', gender: 'men', code: 'Reserve Extrait · 32%', formulation: 'Reserve Extrait · 32%',
+          vibe: 'Spiced · Tobacco · Sweet-Warm', story: 'Mandarin, cardamom and pink pepper open onto tobacco leaf, dark cacao and cinnamon: dry spice with a bittersweet warmth. Amber, vanilla, tonka and sandalwood turn the mood intimate and nocturnal, confident without being loud.', notesConfirmed: true,
+          pyramid: null, image: '/assets/images/after_hours_01.jpg.jpg', tint: '#161a21',
+          gallery: ['/assets/images/after_hours_01.jpg.jpg', '/assets/images/after_hours_02.jpg.jpg', '/assets/images/after_hours_03.jpg.jpg', '/assets/images/after_hours_04.jpg.jpg', '/assets/images/after_hours_05.jpg.jpg']
+        },
+        {
+          id: 'liquid-gold', name: 'LIQUID GOLD', gender: 'men', code: 'Eau de Parfum · 22%', formulation: 'Eau de Parfum · 22%',
+          vibe: 'Saffron · Cedar · Golden Amber', story: 'Honeyed bergamot and Mongra saffron glow over aged deodar cedar and golden labdanum. Golden ambergris and cashmere musk bring a tactile, resinous warmth—measured, luminous and quietly opulent.', notesConfirmed: true,
+          pyramid: { top: ['Royal Mongra Saffron', 'Warm Honeyed Bergamot'], heart: ['Aged Deodar Cedar', 'Golden Labdanum'], base: ['Golden Ambergris', 'Velvet Cashmere Musk'] },
+          image: '/assets/images/liquid_gold_01.jpg.jpg', tint: '#8c7441', gallery: ['/assets/images/liquid_gold_01.jpg.jpg', '/assets/images/liquid_gold_02.jpg.PNG', '/assets/images/liquid_gold_03.jpg.PNG', '/assets/images/liquid_gold_04.jpg.PNG', '/assets/images/liquid_gold_05.jpg.jpg']
+        },
+        {
+          id: 'amber-dawn', name: 'AMBER DAWN', gender: 'men', code: 'Eau de Parfum · 22%', formulation: 'Eau de Parfum · 22%',
+          vibe: 'Luminous Amber · Rose Resin · Sandalwood', story: 'Sun-warmed mandarin and crushed pink pepper open with a bright, dry sparkle. Crimson rose resin and smoked labdanum deepen into spiced sandalwood and warm amber—a poised, enveloping warmth with quiet authority.', notesConfirmed: true,
+          pyramid: { top: ['Sun-Warmed Mandarin Zest', 'Crushed Pink Pepper'], heart: ['Crimson Rose Resin', 'Smoked Labdanum'], base: ['Spiced Sandalwood', 'Warm Amber Resin'] },
+          image: '/assets/images/amber_dawn_01.jpg.jpg', tint: '#a25b39', gallery: ['/assets/images/amber_dawn_01.jpg.jpg', '/assets/images/amber_dawn_02.jpg.jpg', '/assets/images/amber_dawn_03.jpg.jpg', '/assets/images/amber_dawn_04.jpg.jpg', '/assets/images/amber_dawn_05.jpg.jpg']
+        },
+        {
+          id: 'eclipse-noir', name: 'ECLIPSE NOIR', gender: 'men', code: 'Eau de Parfum · 22%', formulation: 'Eau de Parfum · 22%',
+          vibe: 'Nocturnal Spice · Walnut · Dark Resin', story: 'Roasted nutmeg and black cardamom bring dry, nocturnal spice; walnut and dark olibanum add a resinous, meditative depth. Black amber and smoked guaiac wood leave a shadowed, deliberate presence—enigmatic and self-contained.', notesConfirmed: true,
+          pyramid: { top: ['Roasted Nutmeg', 'Black Cardamom'], heart: ['Seasoned Carved Walnut', 'Dark Olibanum'], base: ['Black Amber', 'Smoked Guaiac Wood'] },
+          image: '/assets/images/eclipse_noir_01.jpg.jpg', tint: '#272633', gallery: ['/assets/images/eclipse_noir_01.jpg.jpg', '/assets/images/eclipse_noir_02.jpg.jpg', '/assets/images/eclipse_noir_03.jpg.jpg', '/assets/images/eclipse_noir_04.jpg.jpg', '/assets/images/eclipse_noir_05.jpg.jpg']
+        },
+        {
+          id: 'luma-musk', name: 'LUMA MUSK', gender: 'women', code: '', formulation: '',
+          vibe: 'Bright Pear · White Florals · Soft Musk Woods', story: 'Juicy pear and bergamot feel like clean light against orange blossom and jasmine. White musk and sandalwood soften the edges into skin-warm comfort—gentle, open and quietly radiant.', notesConfirmed: false,
+          pyramid: { top: ['Bergamot', 'Pear'], heart: ['Orange Blossom', 'Jasmine'], base: ['White Musk', 'Sandalwood'] }, image: '/assets/images/luma_musk_01.jpg.jpg', tint: '#e6dfd1', gallery: ['/assets/images/luma_musk_01.jpg.jpg', '/assets/images/luma_musk_02.jpg.jpg', '/assets/images/luma_musk_03.jpg.jpg', '/assets/images/luma_musk_04.jpg.PNG', '/assets/images/luma_musk_05.jpg.jpg']
+        },
+        {
+          id: 'iris-affair', name: 'IRIS AFFAIR', gender: 'women', code: '', formulation: '',
+          vibe: 'Spiced Iris · Violet · Creamy Woods · Skin Musk', story: 'Cardamom and pink pepper lift a powder-soft heart of iris and violet, with a creamy coconut nuance just beneath the petals. Sandalwood and cashmere musk settle close and smooth—intimate, thoughtful and quietly alluring.', notesConfirmed: false,
+          pyramid: { top: ['Cardamom', 'Pink Pepper'], heart: ['Iris', 'Violet', 'Subtle Coconut Nuance'], base: ['Sandalwood', 'Cashmere Musk Accord'] }, image: '/assets/images/iris_affair_01.jpg.jpg', tint: '#94808e', gallery: ['/assets/images/iris_affair_01.jpg.jpg', '/assets/images/iris_affair_02.jpg.jpg', '/assets/images/iris_affair_03.jpg.jpg', '/assets/images/iris_affair_04.jpg.jpg']
+        },
+        {
+          id: 'valor-velvet', name: 'VALOR VELVET', gender: 'women', code: '', formulation: '',
+          vibe: 'Dark Cherry · Bitter Citrus · Almond Vanilla · Warm Woods', story: 'Dark cherry meets bitter orange, vivid at first, then softened by almond and vanilla. Tonka and warm woods leave a velvety, close-held warmth—sensual and composed, with a darker edge.', notesConfirmed: false,
+          pyramid: { top: ['Black Cherry', 'Bitter Orange'], heart: ['Almond', 'Vanilla'], base: ['Tonka', 'Warm Woods'] }, image: '/assets/images/valor_velvet_01.jpg.jpg', tint: '#702331', gallery: ['/assets/images/valor_velvet_01.jpg.jpg', '/assets/images/valor_velvet_02.jpg.jpg', '/assets/images/valor_velvet_03.jpg.jpg', '/assets/images/valor_velvet_04.jpg.jpg', '/assets/images/valor_velvet_05.jpg.jpg']
+        },
+        {
+          id: 'peche-doree', name: 'PÊCHE DORÉE', gender: 'women', code: '', formulation: '',
+          vibe: 'Peach · Nectarine · Citrus · Soft Florals · Warm Skin Musk', story: 'Ripe peach and nectarine brighten with bergamot and mandarin, then drift into orange blossom and soft jasmine. White musk, sheer sandalwood and amber feel sun-warmed and tender—playful, feminine and naturally inviting.', notesConfirmed: true,
+          pyramid: { top: ['Peach', 'Nectarine', 'Bergamot', 'Mandarin'], heart: ['Orange Blossom', 'Soft Jasmine'], base: ['White Musk', 'Sheer Sandalwood', 'Amber'] }, image: '/assets/images/peche_doree_01.jpg.jpg', tint: '#c87957', gallery: ['/assets/images/peche_doree_01.jpg.jpg', '/assets/images/peche_doree_02.jpg.jpg', '/assets/images/peche_doree_03.jpg.jpg', '/assets/images/peche_doree_04.jpg.jpg', '/assets/images/peche_doree_05.jpg.jpg']
+        },
+        {
+          id: 'lueur-de-mystere', name: 'LUEUR DE MYSTÈRE', gender: 'women', code: '', formulation: '',
+          vibe: 'Champaca · Jasmine Sambac · Green Mandarin Leaf · Cardamom · Sandalwood', story: 'Champaca opens with a rich, apricot-like floral glow, while jasmine sambac, green mandarin leaf and cardamom create a green, spiced tension. Sandalwood and restrained benzoin settle into creamy shadow—sensual, intriguing and never sugary.', notesConfirmed: true,
+          pyramid: { top: ['Champaca Absolute'], heart: ['Jasmine Sambac', 'Green Mandarin Leaf', 'Cardamom'], base: ['Sandalwood', 'Restrained Benzoin'] }, image: '/assets/images/lueur_de_mystere_01.jpg.jpg', tint: '#4a2639', gallery: ['/assets/images/lueur_de_mystere_01.jpg.jpg', '/assets/images/lueur_de_mystere_02.jpg.jpg', '/assets/images/lueur_de_mystere_03.jpg.jpg', '/assets/images/lueur_de_mystere_04.jpg.jpg', '/assets/images/lueur_de_mystere_05.jpg.WEBP']
+        },
+        {
+          id: 'almendra-oscura', name: 'ALMENDRA OSCURA', gender: 'women', code: '', formulation: '',
+          vibe: 'Dark Almond · Green Cardamom · Pink Pepper · Creamy Almond · Sandalwood', story: 'Green cardamom, pink pepper and a restrained flash of bergamot cut through creamy almond and magnolia. A subtle milky facet, sandalwood, benzoin and soft musk create skin-warm depth—sensual, contemplative and quietly Mediterranean.', notesConfirmed: true,
+          pyramid: { top: ['Green Cardamom', 'Pink Pepper', 'Restrained Bergamot'], heart: ['Creamy Almond Accord', 'Magnolia', 'Subtle Milky Facet'], base: ['Sandalwood', 'Restrained Benzoin', 'Soft Musk'] }, image: '/assets/images/almendra_oscura_01.jpg.jpg', tint: '#5e4938', gallery: ['/assets/images/almendra_oscura_01.jpg.jpg', '/assets/images/almendra_oscura_02.jpg.PNG', '/assets/images/almendra_oscura_03.jpg.WEBP', '/assets/images/almendra_oscura_04.jpg.jpg', '/assets/images/almendra_oscura_05.jpg.WEBP']
+        }
+      ];
+
+      var CATALOGUE_PRODUCTS = {};
+      FRAGRANCES.forEach(function (f, i) {
+        CATALOGUE_PRODUCTS[f.id] = { id: f.id, index: i, title: f.name, image: f.image };
+        SIZES.forEach(function (s) {
+          var sku = f.id + '-' + s.ml;
+          CATALOGUE_PRODUCTS[sku] = { id: sku, index: i, title: f.name, price: s.price, volume: s.ml + ' ml', vessel: f.formulation, image: f.image };
+        });
+      });
+      var studyKeys = FRAGRANCES.map(function (f) { return f.id; });
+      var selectedSize = 100;
+      var discoveryTier = 6; // 6 (₹5,500) or 3 (₹3,750)
+      var discoveryCounts = [2, 2, 2]; // [NEW SEDUCTION, THE UNRESISTED, AFTER HOURS]
+
+      window.openDiscoverySubmenu = function (tier) {
+        if (tier === 3 || tier === 6) {
+          window.selectDiscoveryTier(tier);
+        } else {
+          renderDiscoverySubmenu();
+        }
+        window.navigateTo('journey');
+      };
+
+      window.zoomDiscoveryImage = function () {
+        var list = [
+          { src: ZARYA_ASSETS.discovery_coffret, alt: 'Perfume Discovery Set — Set of 6 × 10 ml' },
+          { src: ZARYA_ASSETS.discovery_set_3, alt: 'Perfume Discovery Set — Set of 3 × 10 ml' }
+        ];
+        var idx = discoveryTier === 6 ? 0 : 1;
+        window.openLightbox(list[idx].src, list[idx].alt, list, idx);
+      };
+
+      window.selectDiscoveryTier = function (tier) {
+        discoveryTier = (tier === 3) ? 3 : 6;
+        if (discoveryTier === 6) {
+          discoveryCounts = [2, 2, 2];
+        } else {
+          discoveryCounts = [1, 1, 1];
+        }
+        renderDiscoverySubmenu();
+      };
+
+      window.adjustDiscoveryCount = function (fragIdx, delta) {
+        var total = discoveryCounts.reduce(function (sum, n) { return sum + n; }, 0);
+        if (discoveryTier === 1) {
+          // Single 10 ml radio behavior: pick the clicked fragrance
+          discoveryCounts = [0, 0, 0];
+          discoveryCounts[fragIdx] = 1;
+          renderDiscoverySubmenu();
+          return;
+        }
+        var nextVal = discoveryCounts[fragIdx] + delta;
+        if (nextVal < 0) return;
+        if (delta > 0 && total >= discoveryTier) {
+          // Automatically decrement another fragrance with count > 0 so total stays exact and effortless
+          for (var i = 0; i < 3; i++) {
+            var other = (fragIdx + 1 + i) % 3;
+            if (other !== fragIdx && discoveryCounts[other] > 0) {
+              discoveryCounts[other] -= 1;
+              discoveryCounts[fragIdx] += 1;
+              renderDiscoverySubmenu();
+              return;
+            }
+          }
+          return;
+        }
+        discoveryCounts[fragIdx] = nextVal;
+        renderDiscoverySubmenu();
+      };
+
+      function renderDiscoverySubmenu() {
+        var stageImg = document.getElementById('disc-stage-img');
+        var t6 = document.getElementById('disc-thumb-6');
+        var t3 = document.getElementById('disc-thumb-3');
+        if (stageImg) {
+          if (discoveryTier === 6) {
+            stageImg.src = ZARYA_ASSETS.discovery_coffret;
+            stageImg.alt = 'ZARYA Perfume Discovery Set — Box of 6 × 10 ml';
+            if (t6) t6.setAttribute('aria-current', 'true');
+            if (t3) t3.setAttribute('aria-current', 'false');
+          } else {
+            stageImg.src = ZARYA_ASSETS.discovery_set_3;
+            stageImg.alt = 'ZARYA Perfume Discovery Set — Box of 3 × 10 ml';
+            if (t6) t6.setAttribute('aria-current', 'false');
+            if (t3) t3.setAttribute('aria-current', 'true');
+          }
+        }
+
+        [6, 3].forEach(function (t) {
+          var card = document.getElementById('disc-card-' + t);
+          if (card) card.setAttribute('aria-pressed', t === discoveryTier ? 'true' : 'false');
+        });
+
+        document.querySelectorAll('.disc-tier-tab').forEach(function (tab) {
+          var t = parseInt(tab.getAttribute('data-disc-tab'), 10);
+          if (t === discoveryTier) {
+            tab.className = 'disc-tier-tab px-3 py-1.5 text-[10px] font-sans uppercase tracking-wide-caps bg-bone text-obsidian font-medium';
+          } else {
+            tab.className = 'disc-tier-tab px-3 py-1.5 text-[10px] font-sans uppercase tracking-wide-caps border border-white/15 text-mineral hover:text-bone';
+          }
+        });
+
+        var codeEl = document.getElementById('disc-tier-code');
+        var subEl = document.getElementById('disc-builder-subtitle');
+        var countEl = document.getElementById('disc-slot-counter');
+        var barSizeEl = document.getElementById('disc-bar-size-label');
+        var addBtn = document.getElementById('disc-add-bag-btn');
+
+        var total = discoveryCounts.reduce(function (sum, n) { return sum + n; }, 0);
+        var price = discoveryTier === 6 ? 5500 : (discoveryTier === 3 ? 3750 : 1250);
+
+        if (codeEl) {
+          codeEl.textContent = discoveryTier === 6
+            ? 'Collector Coffret · 6 × 10 ml Atomizers'
+            : (discoveryTier === 3 ? 'Trio Coffret · 3 × 10 ml Atomizers' : 'Individual Travel Spray · 10 ml Atomizer');
+        }
+        if (subEl) {
+          subEl.textContent = discoveryTier === 1
+            ? 'Select your preferred 10 ml fragrance spray (₹1,250 each):'
+            : 'Adjust the 10 ml vials below to compose your bespoke Set of ' + discoveryTier + ':';
+        }
+        if (countEl) {
+          countEl.textContent = total + ' / ' + discoveryTier + ' Selected';
+        }
+        if (barSizeEl) {
+          barSizeEl.textContent = discoveryTier === 1 ? '10ml Spray' : (discoveryTier + ' × 10ml');
+        }
+        if (addBtn) {
+          addBtn.textContent = 'ADD TO CART  •  ' + inr(price) + '.00';
+        }
+
+        var rowsWrap = document.getElementById('disc-fragrance-rows');
+        if (!rowsWrap) return;
+        rowsWrap.innerHTML = '';
+
+        FRAGRANCES.forEach(function (f, fi) {
+          var qty = discoveryCounts[fi] || 0;
+          var row = document.createElement('div');
+          row.className = 'py-4 flex items-center justify-between gap-3';
+
+          var left = document.createElement('div');
+          left.className = 'flex items-center gap-3.5 min-w-0 flex-1';
+
+          var thumb = document.createElement('img');
+          thumb.src = f.image;
+          thumb.alt = f.name;
+          thumb.className = 'w-12 h-12 sm:w-14 sm:h-14 object-cover border border-white/10 flex-shrink-0 bg-obsidian';
+
+          var meta = document.createElement('div');
+          meta.className = 'min-w-0 flex-1';
+          meta.innerHTML =
+            '<span class="block text-[9px] font-sans uppercase tracking-wide-caps text-gold">0' + (fi + 1) + ' · ' + f.formulation + '</span>' +
+            '<h3 class="font-serif text-lg sm:text-xl text-bone truncate">' + f.name + '</h3>' +
+            '<span class="block text-[11px] font-sans text-mineral">10 ml Travel Atomizer</span>';
+
+          left.appendChild(thumb);
+          left.appendChild(meta);
+
+          var right = document.createElement('div');
+          right.className = 'flex items-center gap-2 flex-shrink-0';
+
+          if (discoveryTier === 1) {
+            var pickBtn = document.createElement('button');
+            pickBtn.type = 'button';
+            pickBtn.className = qty > 0
+              ? 'px-3.5 py-2 bg-gold text-obsidian text-[10px] font-sans uppercase tracking-wide-caps font-medium'
+              : 'px-3.5 py-2 border border-white/20 text-bone hover:border-gold text-[10px] font-sans uppercase tracking-wide-caps';
+            pickBtn.textContent = qty > 0 ? 'Selected' : 'Select';
+            pickBtn.addEventListener('click', function () { window.adjustDiscoveryCount(fi, 1); });
+            right.appendChild(pickBtn);
+          } else {
+            var stepper = document.createElement('div');
+            stepper.className = 'inline-flex items-center border border-white/15 bg-obsidian';
+
+            var mBtn = document.createElement('button');
+            mBtn.type = 'button';
+            mBtn.className = 'w-8 h-8 flex items-center justify-center text-mineral hover:text-bone text-sm focus:outline-none';
+            mBtn.textContent = '−';
+            mBtn.setAttribute('aria-label', 'Decrease ' + f.name);
+            mBtn.addEventListener('click', function () { window.adjustDiscoveryCount(fi, -1); });
+
+            var qSpan = document.createElement('span');
+            qSpan.className = 'w-8 text-center text-xs font-sans text-bone font-medium';
+            qSpan.textContent = String(qty);
+
+            var pBtn = document.createElement('button');
+            pBtn.type = 'button';
+            pBtn.className = 'w-8 h-8 flex items-center justify-center text-mineral hover:text-bone text-sm focus:outline-none';
+            pBtn.textContent = '+';
+            pBtn.setAttribute('aria-label', 'Increase ' + f.name);
+            pBtn.addEventListener('click', function () { window.adjustDiscoveryCount(fi, 1); });
+
+            stepper.appendChild(mBtn);
+            stepper.appendChild(qSpan);
+            stepper.appendChild(pBtn);
+            right.appendChild(stepper);
+          }
+
+          row.appendChild(left);
+          row.appendChild(right);
+          rowsWrap.appendChild(row);
+        });
+      }
+
+      window.addDiscoverySelectionToBag = function () {
+        var total = discoveryCounts.reduce(function (sum, n) { return sum + n; }, 0);
+        if (total < discoveryTier) {
+          for (var fi = 0; fi < FRAGRANCES.length && total < discoveryTier; fi++) {
+            if (!discoveryCounts[fi]) { discoveryCounts[fi] = 1; total++; }
+          }
+          renderDiscoverySubmenu();
+        }
+        if (discoveryTier === 1) {
+          var chosenIdx = discoveryCounts.findIndex(function (n) { return n > 0; });
+          if (chosenIdx < 0) chosenIdx = 0;
+          var chosen = FRAGRANCES[chosenIdx];
+          var singleSku = chosen.id + '-10';
+          CATALOGUE_PRODUCTS[singleSku] = { id: singleSku, index: chosenIdx, title: chosen.name + ' · 10 ml', price: 1250, volume: '10 ml', vessel: chosen.formulation, image: chosen.image };
+          window.addToCart(singleSku);
+          return;
+        }
+        var parts = [];
+        FRAGRANCES.forEach(function (f, fi) {
+          if (discoveryCounts[fi] > 0) parts.push(discoveryCounts[fi] + '× ' + f.name);
+        });
+        var price = discoveryTier === 6 ? 5500 : 3750;
+        var sku = 'discovery-set-' + discoveryTier + '-' + discoveryCounts.join('-');
+        CATALOGUE_PRODUCTS[sku] = {
+          id: sku, index: -1, title: 'Perfume Discovery Set (Set of ' + discoveryTier + ')',
+          price: price, volume: discoveryTier + ' × 10 ml', vessel: parts.join(', '),
+          image: discoveryTier === 6 ? ZARYA_ASSETS.discovery_coffret : ZARYA_ASSETS.discovery_set_3
+        };
+        window.addToCart(sku);
+      };;
+      renderDiscoverySubmenu();
+
+
+      function renderRecentlyViewed() {
+        var bar = document.getElementById('recently-viewed-bar');
+        var list = document.getElementById('recently-viewed-list');
+        if (!bar || !list) return;
+        if (!allowSessionMemory || recentlyViewed.length === 0) {
+          bar.classList.add('hidden');
+          return;
+        }
+        bar.classList.remove('hidden');
+        list.innerHTML = '';
+        recentlyViewed.forEach(function (idx) {
+          var key = studyKeys[idx];
+          var item = CATALOGUE_PRODUCTS[key];
+          if (!item) return;
+          var btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'px-3 py-1 bg-white border border-obsidian/15 text-[11px] font-sans text-obsidian hover:border-gold-dark transition-colors';
+          btn.textContent = item.title;
+          btn.addEventListener('click', function () {
+            window.openPerfumePage(idx);
+          });
+          list.appendChild(btn);
+        });
+      }
+
+      var activeGallerySrc = '';
+      var activeGalleryAlt = '';
+      var SUBMENU_THEMES = [
+        {
+          // 01. NEW SEDUCTION — Warm Champagne-Gold & Gilded Amber-Ivory Vibe
+          sectionBg: 'radial-gradient(ellipse at 50% 0%, #2E2414 0%, #17120A 48%, #090806 100%)',
+          cardBg: 'rgba(31, 25, 14, 0.86)',
+          cardBorder: 'rgba(222, 186, 112, 0.30)',
+          accent: '#E5C478',
+          btnBg: '#3D301B',
+          activeTabBg: '#E5C478',
+          activeTabText: '#08080A',
+          vibeTagline: 'Warm Champagne-Gold & Gilded Saffron Nocturne'
+        },
+        {
+          // 02. THE UNRESISTED — Deep Imperial Crimson-Ruby & Burnished Amber Vibe
+          sectionBg: 'radial-gradient(ellipse at 50% 0%, #3E0A11 0%, #210509 48%, #0B0305 100%)',
+          cardBg: 'rgba(39, 8, 13, 0.86)',
+          cardBorder: 'rgba(224, 132, 96, 0.32)',
+          accent: '#E49B68',
+          btnBg: '#4E111A',
+          activeTabBg: '#E49B68',
+          activeTabText: '#08080A',
+          vibeTagline: 'Deep Crimson-Amber & High-Altitude Cedarwood Atelier'
+        },
+        {
+          // 03. AFTER HOURS — Midnight Sapphire-Navy & Smoked Silver-Gold Vibe
+          sectionBg: 'radial-gradient(ellipse at 50% 0%, #131E32 0%, #0B111D 48%, #05070C 100%)',
+          cardBg: 'rgba(15, 23, 38, 0.86)',
+          cardBorder: 'rgba(168, 188, 218, 0.28)',
+          accent: '#C4D2E6',
+          btnBg: '#1C2940',
+          activeTabBg: '#C4D2E6',
+          activeTabText: '#08080A',
+          vibeTagline: 'Midnight Sapphire Satin, Smoked Timber & Silvered Ambergris'
+        }
+      ];
+
+      window.selectProductSize = function (mlVal) {
+        selectedSize = parseInt(mlVal, 10) || 50;
+        renderSizeOptions();
+      };
+
+      var activeGalleryIndex = 0;
+      window.zoomActiveProductImage = function () {
+        var f = FRAGRANCES[currentStudyIndex];
+        if (!f) return;
+        var allPics = [f.image].concat(f.gallery || []);
+        var list = allPics.map(function (s, i) {
+          return { src: s, alt: f.name + ' — Angle 0' + (i + 1) };
+        });
+        window.openLightbox(activeGallerySrc || f.image, activeGalleryAlt || f.name, list, activeGalleryIndex);
+      };
+
+      window.toggleWishlistCurrent = function () {
+        var btn = document.getElementById('prod-wishlist-btn');
+        if (!btn) return;
+        var pressed = btn.getAttribute('aria-pressed') === 'true';
+        btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+        btn.classList.toggle('text-gold', !pressed);
+        var f = FRAGRANCES[currentStudyIndex];
+        if (f) {
+          showBagToast(f.name + (!pressed ? ' saved to your private wishlist.' : ' removed from your wishlist.'));
+        }
+      };
+
+      function renderSizeOptions() {
+        var f = FRAGRANCES[currentStudyIndex];
+        var wrap = document.getElementById('prod-size-options');
+        if (!f || !wrap) return;
+        wrap.innerHTML = '';
+        SIZES.forEach(function (s) {
+          var b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'size-opt text-left px-5 py-3.5 border border-white/15 hover:border-gold transition-colors';
+          b.setAttribute('aria-pressed', s.ml === selectedSize ? 'true' : 'false');
+          b.innerHTML = '<span class="block text-[10px] font-sans uppercase tracking-wide-caps text-mineral">' + s.ml + ' ml</span>' +
+                        '<span class="block font-serif text-2xl sm:text-3xl text-bone mt-0.5">' + inr(s.price) + '</span>';
+          b.addEventListener('click', function () { selectedSize = s.ml; renderSizeOptions(); });
+          wrap.appendChild(b);
+        });
+        var sel = document.getElementById('prod-size-select');
+        if (sel) sel.value = String(selectedSize);
+        var cur = SIZES.filter(function (s) { return s.ml === selectedSize; })[0];
+        var addBtn = document.getElementById('prod-page-add-btn');
+        if (addBtn && cur) addBtn.textContent = 'ADD TO CART  •  ' + inr(cur.price) + '.00';
+      }
+
+      var lightboxList = [];
+      var lightboxIndex = 0;
+
+      function updateLightboxView() {
+        var im = document.getElementById('zarya-lightbox-img');
+        var cap = document.getElementById('zarya-lightbox-caption');
+        var zBtn = document.getElementById('zarya-lightbox-zoom-btn');
+        var thumbs = document.getElementById('zarya-lightbox-thumbs');
+        if (!im || lightboxList.length === 0) return;
+        var item = lightboxList[lightboxIndex] || lightboxList[0];
+        im.classList.remove('is-zoomed');
+        if (zBtn) zBtn.textContent = 'Zoom +';
+        im.src = item.src;
+        im.alt = item.alt || '';
+        if (cap) cap.textContent = item.alt || 'ZARYA — Haute Parfumerie';
+        if (thumbs) {
+          thumbs.innerHTML = '';
+          if (lightboxList.length > 1) {
+            lightboxList.forEach(function (entry, idx) {
+              var b = document.createElement('button');
+              b.type = 'button';
+              b.className = 'w-11 h-11 overflow-hidden border transition-all ' + (idx === lightboxIndex ? 'border-gold p-0.5 bg-white/90' : 'border-white/20 opacity-65 hover:opacity-100');
+              var tim = document.createElement('img');
+              tim.src = entry.src;
+              tim.alt = entry.alt || '';
+              tim.className = 'w-full h-full object-cover block';
+              b.appendChild(tim);
+              b.addEventListener('click', function (ev) {
+                ev.stopPropagation();
+                lightboxIndex = idx;
+                updateLightboxView();
+              });
+              thumbs.appendChild(b);
+            });
+          }
+        }
+      }
+
+      window.openLightbox = function (src, alt, list, startIdx) {
+        var lb = document.getElementById('zarya-lightbox');
+        if (!lb) return;
+        if (Array.isArray(list) && list.length > 0) {
+          lightboxList = list;
+          lightboxIndex = typeof startIdx === 'number' ? startIdx : 0;
+        } else {
+          lightboxList = [{ src: src, alt: alt || 'ZARYA — Haute Parfumerie' }];
+          lightboxIndex = 0;
+        }
+        updateLightboxView();
+        lb.classList.add('open');
+      };
+
+      window.closeLightbox = function () {
+        var lb = document.getElementById('zarya-lightbox');
+        var im = document.getElementById('zarya-lightbox-img');
+        if (im) im.classList.remove('is-zoomed');
+        if (lb) lb.classList.remove('open');
+      };
+
+      window.handleLightboxBackdropClick = function (e) {
+        if (e.target && e.target.id === 'zarya-lightbox') {
+          window.closeLightbox();
+        }
+      };
+
+      window.toggleLightboxZoom = function (e) {
+        if (e) e.stopPropagation();
+        var im = document.getElementById('zarya-lightbox-img');
+        var zBtn = document.getElementById('zarya-lightbox-zoom-btn');
+        if (!im) return;
+        var zoomed = im.classList.toggle('is-zoomed');
+        if (zBtn) zBtn.textContent = zoomed ? 'Zoom −' : 'Zoom +';
+      };
+
+      window.stepLightboxImage = function (delta, e) {
+        if (e) e.stopPropagation();
+        if (lightboxList.length <= 1) return;
+        lightboxIndex = (lightboxIndex + delta + lightboxList.length) % lightboxList.length;
+        updateLightboxView();
+      };
+
+      window.toggleContactSubmenu = function (prefix) {
+        var panel = document.getElementById(prefix + '-contact-panel');
+        var btn = document.getElementById(prefix + '-contact-toggle');
+        var icon = document.getElementById(prefix + '-contact-icon');
+        if (!panel) return;
+        var isHidden = panel.classList.toggle('hidden');
+        if (btn) btn.setAttribute('aria-expanded', isHidden ? 'false' : 'true');
+        if (icon) icon.textContent = isHidden ? '+' : '−';
+      };
+
+      window.copyHouseEmail = function () {
+        var email = 'zaryaindustries@gmail.com';
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(email).catch(function () {});
+          } else {
+            var ta = document.createElement('textarea');
+            ta.value = email;
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand('copy');
+            document.body.removeChild(ta);
+          }
+        } catch (err) {}
+        showBagToast('Copied zaryaindustries@gmail.com to clipboard.');
+      };
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') window.closeLightbox(); });
+
+      window.openPerfumePage = function (index, fromHistory) {
+        var f = FRAGRANCES[index];
+        if (!f) return;
+        currentStudyIndex = index;
+        selectedSize = 100;
+
+        document.getElementById('prod-page-code').textContent = f.code;
+        document.getElementById('prod-page-title').textContent = f.name;
+        var img = document.getElementById('prod-page-img');
+        activeGalleryIndex = 0;
+        activeGallerySrc = f.image;
+        activeGalleryAlt = f.name + ' — ZARYA 100 ml fragrance bottle';
+        img.src = activeGallerySrc;
+        img.alt = activeGalleryAlt;
+
+        var theme = SUBMENU_THEMES[index] || SUBMENU_THEMES[0];
+        var prodSec = document.getElementById('prod-section');
+        if (prodSec) prodSec.style.background = theme.sectionBg;
+
+        var vibeEl = document.getElementById('prod-vibe-tagline');
+        if (vibeEl) {
+          vibeEl.textContent = f.vibe || theme.vibeTagline;
+          vibeEl.style.color = theme.accent;
+        }
+
+        var storyEl = document.getElementById('prod-fragrance-description');
+        if (storyEl) storyEl.textContent = f.story || '';
+
+        var codeEl = document.getElementById('prod-page-code');
+        if (codeEl) codeEl.style.color = theme.accent;
+
+        ['prod-purchase-card', 'prod-formulation-card', 'prod-notes-card'].forEach(function (cid) {
+          var cEl = document.getElementById(cid);
+          if (cEl) {
+            cEl.style.backgroundColor = theme.cardBg;
+            cEl.style.borderColor = theme.cardBorder;
+          }
+        });
+
+        ['prod-conc-label', 'prod-notes-label'].forEach(function (lid) {
+          var lEl = document.getElementById(lid);
+          if (lEl) lEl.style.color = theme.accent;
+        });
+
+        var addBtnEl = document.getElementById('prod-page-add-btn');
+        if (addBtnEl) {
+          addBtnEl.style.backgroundColor = theme.btnBg;
+        }
+
+        var form = document.getElementById('prod-page-formulation');
+        form.textContent = f.formulation || '';
+
+        var notes = document.getElementById('prod-page-notes');
+        notes.innerHTML = '';
+        if (f.pyramid) {
+          var tiers = [
+            { label: 'Top Notes', items: f.pyramid.top },
+            { label: 'Heart Notes', items: f.pyramid.heart },
+            { label: 'Base Notes', items: f.pyramid.base }
+          ];
+          tiers.forEach(function (tier) {
+            var col = document.createElement('div');
+            col.className = 'border-t border-white/10 pt-4';
+            var h = document.createElement('h3');
+            h.className = 'text-[10px] font-sans uppercase tracking-wide-caps mb-3';
+            h.style.color = theme.accent;
+            h.textContent = tier.label;
+            col.appendChild(h);
+            var ul = document.createElement('ul');
+            ul.className = 'space-y-2 text-sm font-serif text-bone';
+            tier.items.forEach(function (noteText) {
+              var li = document.createElement('li');
+              li.className = 'flex items-center gap-2.5';
+              li.innerHTML = '<span class="w-1.5 h-1.5 rounded-full flex-shrink-0" style="background-color:' + theme.accent + ';"></span>';
+              var sp = document.createElement('span');
+              sp.textContent = noteText;
+              li.appendChild(sp);
+              ul.appendChild(li);
+            });
+            col.appendChild(ul);
+            notes.appendChild(col);
+          });
+        }
+
+        if (!f.pyramid && notes) {
+          notes.innerHTML = '';
+          if (f.notes && f.notes.length) {
+            var known = document.createElement('div');
+            known.className = 'md:col-span-3 border-t border-white/10 pt-4';
+            var knownTitle = document.createElement('h3');
+            knownTitle.className = 'text-[10px] font-sans uppercase tracking-wide-caps mb-3';
+            knownTitle.style.color = theme.accent;
+            knownTitle.textContent = f.notesConfirmed ? 'Confirmed Notes' : 'Fragrance Direction';
+            known.appendChild(knownTitle);
+            var knownList = document.createElement('p');
+            knownList.className = 'text-sm font-serif text-bone leading-relaxed';
+            knownList.textContent = f.notes.join(' · ');
+            known.appendChild(knownList);
+            notes.appendChild(known);
+          } else {
+            var pending = document.createElement('p');
+            pending.className = 'md:col-span-3 text-sm font-sans leading-relaxed text-mineral';
+            pending.textContent = 'Fragrance notes will be published once confirmed.';
+            notes.appendChild(pending);
+          }
+        }
+
+        var gal = document.getElementById('prod-gallery');
+        gal.innerHTML = '';
+        var allPics = [f.image].concat(f.gallery || []);
+        allPics.forEach(function (src, gi) {
+          var b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'prod-thumb-btn w-12 h-12 sm:w-14 sm:h-14 overflow-hidden border border-black/20 bg-white/80 focus:outline-none';
+          b.setAttribute('aria-current', gi === 0 ? 'true' : 'false');
+          b.setAttribute('aria-label', 'View ' + f.name + ' angle ' + (gi + 1));
+          var im = document.createElement('img');
+          im.src = src;
+          im.alt = f.name + ' — angle ' + (gi + 1);
+          im.className = 'w-full h-full object-cover block';
+          b.appendChild(im);
+          b.addEventListener('click', function () {
+            activeGalleryIndex = gi;
+            activeGallerySrc = src;
+            activeGalleryAlt = im.alt;
+            img.src = src;
+            img.alt = im.alt;
+            gal.querySelectorAll('.prod-thumb-btn').forEach(function (tb, ti) {
+              tb.setAttribute('aria-current', ti === gi ? 'true' : 'false');
+            });
+          });
+          gal.appendChild(b);
+        });
+
+        renderSizeOptions();
+
+        document.querySelectorAll('.prod-switch-tab').forEach(function (tab) {
+          var tIdx = parseInt(tab.getAttribute('data-prod-tab'), 10);
+          if (tIdx === index) {
+            tab.className = 'prod-switch-tab px-3 py-1.5 text-[10px] font-sans uppercase tracking-wide-caps bg-bone text-obsidian font-medium';
+          } else {
+            tab.className = 'prod-switch-tab px-3 py-1.5 text-[10px] font-sans uppercase tracking-wide-caps border border-white/15 text-mineral hover:text-bone';
+          }
+        });
+
+        if (allowSessionMemory && recentlyViewed.indexOf(index) === -1) {
+          recentlyViewed.unshift(index);
+          if (recentlyViewed.length > 3) recentlyViewed.pop();
+          try { localStorage.setItem('zarya_recent_fragrances', JSON.stringify(recentlyViewed)); } catch (e) {}
+          renderRecentlyViewed();
+        }
+
+        window.navigateTo('product', !!fromHistory);
+      };
+
+      window.filterCatalogue = function (cat) {
+        document.querySelectorAll('.cat-filter-btn').forEach(function (btn) {
+          var isMatch = btn.getAttribute('data-cat-filter') === cat;
+          if (isMatch) {
+            btn.className = 'cat-filter-btn px-4 py-2 text-[11px] font-sans uppercase tracking-wide-caps bg-obsidian text-bone';
+          } else {
+            btn.className = 'cat-filter-btn px-4 py-2 text-[11px] font-sans uppercase tracking-wide-caps border border-obsidian/20 text-obsidian hover:border-obsidian';
+          }
+        });
+        document.querySelectorAll('[data-cat-item]').forEach(function (card) {
+          var itemCat = card.getAttribute('data-cat-item');
+          if (cat === 'all' || itemCat === cat) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      };
+
+      window.inquireCoffret = function () {
+        var select = document.getElementById('inq-interest');
+        if (select) select.value = 'coffret';
+        if (window.closeCartDrawer) window.closeCartDrawer();
+        window.navigateTo('client-services');
+      };
+
+      window.inquireCurrentStudy = function () {
+        var key = studyKeys[currentStudyIndex] || 'study-1';
+        var select = document.getElementById('inq-interest');
+        if (select) select.value = key;
+        window.navigateTo('client-services');
+      };
+
+      // --- 3. Shopping Bag / Cart Engine ---
+      var cart = [];
+      try {
+        var savedCart = localStorage.getItem('zarya_shopping_bag');
+        if (savedCart) cart = JSON.parse(savedCart) || [];
+        cart = cart.filter(function (c) { var p = CATALOGUE_PRODUCTS[c.id]; return p && p.price > 0; });
+      } catch (e) {}
+
+      function saveCart() {
+        try {
+          localStorage.setItem('zarya_shopping_bag', JSON.stringify(cart));
+        } catch (e) {}
+      }
+
+      function renderCart() {
+        var totalCount = 0;
+        var subtotal = 0;
+        cart.forEach(function (entry) {
+          totalCount += entry.qty;
+          var p = CATALOGUE_PRODUCTS[entry.id];
+          if (p) subtotal += p.price * entry.qty;
+        });
+
+        var badge = document.getElementById('cart-count-badge');
+        if (badge) badge.textContent = String(totalCount);
+
+        var emptyState = document.getElementById('cart-empty-state');
+        var itemsWrapper = document.getElementById('cart-items-wrapper');
+        var footerSummary = document.getElementById('cart-footer-summary');
+        var listEl = document.getElementById('cart-items-list');
+        var subtotalEl = document.getElementById('cart-subtotal');
+
+        if (!listEl) return;
+
+        if (cart.length === 0) {
+          emptyState.classList.remove('hidden');
+          itemsWrapper.classList.add('hidden');
+          footerSummary.classList.add('hidden');
+          return;
+        }
+
+        emptyState.classList.add('hidden');
+        itemsWrapper.classList.remove('hidden');
+        footerSummary.classList.remove('hidden');
+        if (subtotalEl) subtotalEl.textContent = inr(subtotal);
+
+        listEl.innerHTML = '';
+        cart.forEach(function (entry) {
+          var prod = CATALOGUE_PRODUCTS[entry.id];
+          if (!prod) return;
+
+          var row = document.createElement('div');
+          row.className = 'pt-4 first:pt-0 flex gap-4 items-center';
+
+          var img = document.createElement('img');
+          img.src = prod.image;
+          img.alt = prod.title;
+          img.className = 'w-16 h-20 object-cover border border-white/10 bg-obsidian flex-shrink-0';
+
+          var info = document.createElement('div');
+          info.className = 'flex-1 min-w-0';
+
+          var titleRow = document.createElement('div');
+          titleRow.className = 'flex justify-between items-baseline gap-2';
+          var title = document.createElement('h4');
+          title.className = 'font-serif text-lg text-bone truncate';
+          title.textContent = prod.title;
+          var price = document.createElement('span');
+          price.className = 'text-xs font-sans text-gold';
+          price.textContent = inr(prod.price * entry.qty);
+          titleRow.appendChild(title);
+          titleRow.appendChild(price);
+
+          var meta = document.createElement('p');
+          meta.className = 'text-[10px] font-sans uppercase tracking-wide-caps text-mineral mt-0.5';
+          meta.textContent = prod.volume + (prod.vessel ? ' • ' + prod.vessel : '');
+
+          var controls = document.createElement('div');
+          controls.className = 'mt-2.5 flex items-center justify-between';
+
+          var qtyGroup = document.createElement('div');
+          qtyGroup.className = 'inline-flex items-center border border-white/15 bg-obsidian text-xs';
+
+          var minusBtn = document.createElement('button');
+          minusBtn.type = 'button';
+          minusBtn.className = 'px-2.5 py-1 text-mineral hover:text-bone';
+          minusBtn.textContent = '−';
+          minusBtn.addEventListener('click', function () {
+            window.updateCartQty(entry.id, -1);
+          });
+
+          var qtySpan = document.createElement('span');
+          qtySpan.className = 'px-2.5 py-1 text-bone text-[11px]';
+          qtySpan.textContent = String(entry.qty);
+
+          var plusBtn = document.createElement('button');
+          plusBtn.type = 'button';
+          plusBtn.className = 'px-2.5 py-1 text-mineral hover:text-bone';
+          plusBtn.textContent = '+';
+          plusBtn.addEventListener('click', function () {
+            window.updateCartQty(entry.id, 1);
+          });
+
+          qtyGroup.appendChild(minusBtn);
+          qtyGroup.appendChild(qtySpan);
+          qtyGroup.appendChild(plusBtn);
+
+          var removeBtn = document.createElement('button');
+          removeBtn.type = 'button';
+          removeBtn.className = 'text-[10px] font-sans uppercase tracking-wide-caps text-mineral hover:text-bone';
+          removeBtn.textContent = 'Remove';
+          removeBtn.addEventListener('click', function () {
+            window.removeFromCart(entry.id);
+          });
+
+          controls.appendChild(qtyGroup);
+          controls.appendChild(removeBtn);
+
+          info.appendChild(titleRow);
+          info.appendChild(meta);
+          info.appendChild(controls);
+
+          row.appendChild(img);
+          row.appendChild(info);
+          listEl.appendChild(row);
+        });
+      }
+
+      var toastTimeout = null;
+      function showBagToast(msg) {
+        var toast = document.getElementById('bag-toast');
+        var text = document.getElementById('bag-toast-text');
+        if (!toast || !text) return;
+        text.textContent = msg;
+        toast.classList.remove('hidden');
+        toast.classList.add('flex');
+        if (toastTimeout) clearTimeout(toastTimeout);
+        toastTimeout = setTimeout(function () {
+          toast.classList.add('hidden');
+          toast.classList.remove('flex');
+        }, 3500);
+      }
+
+      window.addToCart = function (productId) {
+        var prod = CATALOGUE_PRODUCTS[productId];
+        if (!prod) return;
+        var existing = null;
+        for (var i = 0; i < cart.length; i++) {
+          if (cart[i].id === productId) {
+            existing = cart[i];
+            break;
+          }
+        }
+        if (existing) {
+          existing.qty += 1;
+        } else {
+          cart.push({ id: productId, qty: 1 });
+        }
+        document.getElementById('cart-order-confirmed').classList.add('hidden');
+        saveCart();
+        renderCart();
+
+
+        showBagToast(prod.title + ' added to your Shopping Bag.');
+        window.openCartDrawer();
+      };
+
+      window.addCurrentProductToBag = function () {
+        var key = (studyKeys[currentStudyIndex] || 'study-1') + '-' + selectedSize;
+        window.addToCart(key);
+      };
+
+      window.updateCartQty = function (productId, delta) {
+        for (var i = 0; i < cart.length; i++) {
+          if (cart[i].id === productId) {
+            cart[i].qty += delta;
+            if (cart[i].qty <= 0) {
+              cart.splice(i, 1);
+            }
+            break;
+          }
+        }
+        saveCart();
+        renderCart();
+      };
+
+      window.removeFromCart = function (productId) {
+        cart = cart.filter(function (c) { return c.id !== productId; });
+        saveCart();
+        renderCart();
+      };
+
+      window.clearCart = function () {
+        cart = [];
+        saveCart();
+        renderCart();
+      };
+
+      window.openCartDrawer = function () {
+        var backdrop = document.getElementById('cart-drawer-backdrop');
+        var drawer = document.getElementById('cart-drawer');
+        if (backdrop && drawer) {
+          backdrop.classList.remove('hidden');
+          setTimeout(function () {
+            backdrop.classList.remove('opacity-0');
+            drawer.classList.remove('translate-x-full');
+          }, 10);
+        }
+      };
+
+      window.closeCartDrawer = function () {
+        var backdrop = document.getElementById('cart-drawer-backdrop');
+        var drawer = document.getElementById('cart-drawer');
+        if (backdrop && drawer) {
+          backdrop.classList.add('opacity-0');
+          drawer.classList.add('translate-x-full');
+          setTimeout(function () {
+            backdrop.classList.add('hidden');
+          }, 300);
+        }
+      };
+
+      window.toggleCheckoutForm = function () {
+        var form = document.getElementById('cart-checkout-form');
+        var btn = document.getElementById('cart-proceed-btn');
+        if (!form) return;
+        var isHidden = form.classList.toggle('hidden');
+        if (btn) btn.textContent = isHidden ? 'Proceed to Checkout' : 'Hide Checkout Form';
+      };
+
+      window.handleCheckoutSubmit = function (e) {
+        e.preventDefault();
+        if (!cart.length) { showBagToast('Your Shopping Bag is empty.'); return; }
+        var refNum = 'ZRY-PREVIEW-' + Math.floor(100000 + Math.random() * 900000);
+        var lines = [];
+        var subtotal = 0;
+        cart.forEach(function (entry) {
+          var product = CATALOGUE_PRODUCTS[entry.id];
+          if (!product || !product.price) return;
+          var lineTotal = product.price * entry.qty;
+          subtotal += lineTotal;
+          lines.push(entry.qty + ' × ' + product.title + ' (' + product.volume + ') — ' + inr(lineTotal));
+        });
+        var sample = document.getElementById('cart-sample-select');
+        var sampleLabel = sample && sample.options[sample.selectedIndex] ? sample.options[sample.selectedIndex].text : 'Not selected';
+        lines.push('');
+        lines.push('Complimentary sample duo: ' + sampleLabel);
+        lines.push('Subtotal: ' + inr(subtotal));
+        lines.push('Name: ' + document.getElementById('chk-name').value.trim());
+        lines.push('Email: ' + document.getElementById('chk-email').value.trim());
+        lines.push('Delivery address: ' + document.getElementById('chk-address').value.trim());
+        var ref = document.getElementById('cart-order-ref');
+        var summary = document.getElementById('cart-reservation-summary');
+        if (ref) ref.textContent = 'Preview reference: ' + refNum;
+        if (summary) summary.textContent = lines.join('\n');
+        document.getElementById('cart-order-confirmed').classList.remove('hidden');
+        document.getElementById('cart-checkout-form').classList.add('hidden');
+        var btn = document.getElementById('cart-proceed-btn');
+        if (btn) btn.textContent = 'Edit Reservation Details';
+      };
+
+      renderCart();
+
+      // Load stored recently viewed fragrances
+      try {
+        var savedRecent = localStorage.getItem('zarya_recent_fragrances');
+        if (savedRecent) {
+          recentlyViewed = JSON.parse(savedRecent) || [];
+          renderRecentlyViewed();
+        }
+      } catch (e) {}
+
+      // --- 4. Restrained Custom Cursor ---
+      var cursorDot = document.getElementById('cursor-dot');
+      var cursorRing = document.getElementById('cursor-ring');
+      var mouseX = window.innerWidth / 2, mouseY = window.innerHeight / 2;
+      var ringX = mouseX, ringY = mouseY;
+
+      window.addEventListener('mousemove', function (e) {
+        mouseX = e.clientX;
+        mouseY = e.clientY;
+        if (cursorDot) {
+          cursorDot.style.left = mouseX + 'px';
+          cursorDot.style.top = mouseY + 'px';
+        }
+      });
+
+      function animateCursor() {
+        ringX += (mouseX - ringX) * 0.16;
+        ringY += (mouseY - ringY) * 0.16;
+        if (cursorRing) {
+          cursorRing.style.left = ringX + 'px';
+          cursorRing.style.top = ringY + 'px';
+        }
+        requestAnimationFrame(animateCursor);
+      }
+      animateCursor();
+
+      // --- 5. Hero Cinematic Video & Volumetric Light Engine (Automatic, No Buttons) ---
+      var heroMotionActive = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var heroVideo = document.getElementById('hero-video');
+      var canvas = document.getElementById('hero-particles');
+
+      if (canvas) {
+        var ctx = canvas.getContext('2d');
+        var particles = [];
+        var mistBands = [
+          { yRatio: 0.35, amp: 26, speed: 0.00045, phase: 0.0, alpha: 0.06 },
+          { yRatio: 0.58, amp: 34, speed: 0.00032, phase: 2.1, alpha: 0.08 },
+          { yRatio: 0.76, amp: 22, speed: 0.00060, phase: 4.2, alpha: 0.05 }
+        ];
+
+        function resizeCanvas() {
+          canvas.width = canvas.offsetWidth || window.innerWidth;
+          canvas.height = canvas.offsetHeight || window.innerHeight;
+        }
+        window.addEventListener('resize', resizeCanvas);
+        resizeCanvas();
+
+        for (var i = 0; i < 36; i++) {
+          particles.push({
+            x: Math.random() * canvas.width,
+            y: Math.random() * canvas.height,
+            size: Math.random() * 1.6 + 0.4,
+            speedY: -Math.random() * 0.28 - 0.08,
+            speedX: (Math.random() - 0.5) * 0.15,
+            opacity: Math.random() * 0.45 + 0.15
+          });
+        }
+
+        try {
+          if (heroVideo && typeof canvas.captureStream === 'function' && heroMotionActive) {
+            var stream = canvas.captureStream(30);
+            heroVideo.srcObject = stream;
+            heroVideo.play().catch(function () {});
+          }
+        } catch (err) {}
+
+        function drawCinemaScene(timestamp) {
+          ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+          var sweepX = canvas.width * (0.5 + Math.sin(timestamp * 0.00025) * 0.22);
+          var lightGrad = ctx.createRadialGradient(
+            sweepX, canvas.height * 0.32, 10,
+            sweepX, canvas.height * 0.45, Math.max(canvas.width, canvas.height) * 0.65
+          );
+          lightGrad.addColorStop(0, 'rgba(197, 160, 89, 0.11)');
+          lightGrad.addColorStop(0.45, 'rgba(247, 244, 237, 0.03)');
+          lightGrad.addColorStop(1, 'rgba(8, 8, 10, 0)');
+          ctx.fillStyle = lightGrad;
+          ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+          mistBands.forEach(function (band) {
+            var centerY = canvas.height * band.yRatio + Math.sin(timestamp * band.speed + band.phase) * band.amp;
+            var mistGrad = ctx.createLinearGradient(0, centerY - 90, 0, centerY + 90);
+            mistGrad.addColorStop(0, 'rgba(247, 244, 237, 0)');
+            mistGrad.addColorStop(0.5, 'rgba(247, 244, 237, ' + band.alpha + ')');
+            mistGrad.addColorStop(1, 'rgba(247, 244, 237, 0)');
+            ctx.fillStyle = mistGrad;
+            ctx.fillRect(0, centerY - 90, canvas.width, 180);
+          });
+
+          ctx.fillStyle = '#C5A059';
+          particles.forEach(function (p) {
+            ctx.globalAlpha = p.opacity;
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+            ctx.fill();
+            if (heroMotionActive) {
+              p.y += p.speedY;
+              p.x += p.speedX;
+              if (p.y < 0) p.y = canvas.height;
+              if (p.x < 0) p.x = canvas.width;
+              if (p.x > canvas.width) p.x = 0;
+            }
+          });
+          ctx.globalAlpha = 1;
+
+          if (heroMotionActive) {
+            requestAnimationFrame(drawCinemaScene);
+          }
+        }
+        requestAnimationFrame(drawCinemaScene);
+      }
+
+      // --- Clive Christian-inspired Hero & Header Emblem Scroll Transition ---
+      (function () {
+        var wrap = document.getElementById('hero');
+        var scaler = document.getElementById('hero-stag-scale');
+        var copy = document.getElementById('hero-copy');
+        var cue = document.getElementById('hero-scroll-cue');
+        var glow = document.getElementById('hero-glow');
+        var header = document.getElementById('site-header');
+        var hdrEmblem = document.getElementById('header-emblem-btn');
+        if (!wrap || !scaler) return;
+        var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var ticking = false;
+
+        function clamp(v) { return Math.min(1, Math.max(0, v)); }
+
+        function update() {
+          ticking = false;
+          var onHome = (currentView === 'home') && (wrap.offsetParent !== null);
+          var sy = window.scrollY || window.pageYOffset || 0;
+
+          if (header) {
+            if (onHome && sy < 80) {
+              header.classList.add('hero-top-mode');
+            } else {
+              header.classList.remove('hero-top-mode');
+            }
+          }
+
+          if (hdrEmblem) {
+            if (!onHome || reduce) {
+              hdrEmblem.style.transform = 'none';
+            } else {
+              var hp = clamp(sy / 180);
+              var hdrScale = 1.18 - 0.18 * hp;
+              var hdrY = 3 * (1 - hp);
+              hdrEmblem.style.transform = 'translateY(' + hdrY.toFixed(2) + 'px) scale(' + hdrScale.toFixed(4) + ')';
+            }
+          }
+
+          if (!onHome) return;
+          if (reduce) {
+            scaler.style.transform = 'none';
+            scaler.style.opacity = '1';
+            if (copy) { copy.style.opacity = '1'; copy.style.transform = 'none'; }
+            return;
+          }
+
+          var heroH = wrap.offsetHeight || window.innerHeight;
+          var p = clamp(sy / Math.max(1, heroH * 0.85));
+          var scaleVal = 1.0 - 0.22 * p;
+          var yShift = -24 * p;
+          scaler.style.transform = 'translateY(' + yShift.toFixed(1) + 'px) scale(' + scaleVal.toFixed(4) + ')';
+          scaler.style.opacity = (1.0 - 0.65 * p).toFixed(3);
+          if (glow) glow.style.opacity = (0.9 * (1 - p * 0.75)).toFixed(3);
+          if (copy) {
+            copy.style.opacity = (1.0 - clamp(p * 1.4)).toFixed(3);
+            copy.style.transform = 'translateY(' + (p * -14).toFixed(1) + 'px)';
+          }
+          if (cue) cue.style.opacity = (1.0 - clamp(sy / 90)).toFixed(3);
+        }
+
+        function request() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }
+        window.addEventListener('scroll', request, { passive: true });
+        window.addEventListener('resize', request);
+        window.__heroUpdate = update;
+        var _nav = window.navigateTo;
+        window.navigateTo = function (v) { _nav(v); setTimeout(update, 60); };
+        update();
+      })();
+
+      // --- 9. Client Services & Letters From The House Forms ---
+      window.handleInquirySubmit = function (e) {
+        e.preventDefault();
+        document.getElementById('inquiry-form').classList.add('hidden');
+        document.getElementById('inquiry-success').classList.remove('hidden');
+      };
+
+      window.resetInquiryForm = function () {
+        var form = document.getElementById('inquiry-form');
+        if (form) {
+          form.reset();
+          form.classList.remove('hidden');
+        }
+        document.getElementById('inquiry-success').classList.add('hidden');
+      };
+
+      window.handleNewsletterSubmit = function (e) {
+        e.preventDefault();
+        var input = document.getElementById('newsletter-email');
+        var statusBox = document.getElementById('newsletter-status-box');
+        if (input && statusBox) {
+          statusBox.textContent = 'Your address (' + input.value + ') has been recorded for future Letters from the House.';
+          statusBox.className = 'border border-gold/50 bg-obsidian px-4 py-3 text-xs font-sans text-gold';
+          input.value = '';
+        }
+      };
+
+      // --- 10. Privacy & Cookie Settings Modal ---
+      window.openCookieModal = function () {
+        var modal = document.getElementById('cookie-modal');
+        modal.classList.remove('hidden');
+        setTimeout(function () { modal.classList.remove('opacity-0'); }, 10);
+      };
+
+      window.closeCookieModal = function () {
+        var modal = document.getElementById('cookie-modal');
+        modal.classList.add('opacity-0');
+        setTimeout(function () { modal.classList.add('hidden'); }, 300);
+      };
+
+      window.saveCookiePreferences = function () {
+        var toggle = document.getElementById('cookie-memory-toggle');
+        allowSessionMemory = toggle ? toggle.checked : true;
+        if (!allowSessionMemory) {
+          recentlyViewed = [];
+          try { localStorage.removeItem('zarya_recent_fragrances'); } catch (e) {}
+          renderRecentlyViewed();
+        }
+        window.closeCookieModal();
+      };
+
+      window.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          window.closeNavDrawer();
+          window.closeCartDrawer();
+          window.closeCookieModal();
+        }
+      });
+
+
+      // --- Twelve distinct fragrance page themes ---
+      SUBMENU_THEMES = [
+        { sectionBg: 'radial-gradient(ellipse at 50% 0%, #35341e 0%, #121114 54%, #08080A 100%)', cardBg: 'rgba(20, 18, 20, 0.88)', cardBorder: '#8f946366', accent: '#8f9463', btnBg: '#202114', activeTabBg: '#8f9463', activeTabText: '#08080A', vibeTagline: 'Olive Shadow · Aromatic Woods' },
+        { sectionBg: 'radial-gradient(ellipse at 50% 0%, #111d36 0%, #121114 54%, #08080A 100%)', cardBg: 'rgba(20, 18, 20, 0.88)', cardBorder: '#89a5d866', accent: '#89a5d8', btnBg: '#111b30', activeTabBg: '#89a5d8', activeTabText: '#08080A', vibeTagline: 'Midnight Blue · Quiet Magnetism' },
+        { sectionBg: 'radial-gradient(ellipse at 50% 0%, #3b210f 0%, #121114 54%, #08080A 100%)', cardBg: 'rgba(20, 18, 20, 0.88)', cardBorder: '#d18a4e66', accent: '#d18a4e', btnBg: '#241409', activeTabBg: '#d18a4e', activeTabText: '#08080A', vibeTagline: 'Burnt Amber · After-Dark Warmth' },
+        { sectionBg: 'radial-gradient(ellipse at 50% 0%, #3a2e18 0%, #121114 54%, #08080A 100%)', cardBg: 'rgba(20, 18, 20, 0.88)', cardBorder: '#d5b36d66', accent: '#d5b36d', btnBg: '#241c0e', activeTabBg: '#d5b36d', activeTabText: '#08080A', vibeTagline: 'Saffron Gold · Polished Resin' },
+        { sectionBg: 'radial-gradient(ellipse at 50% 0%, #402116 0%, #121114 54%, #08080A 100%)', cardBg: 'rgba(20, 18, 20, 0.88)', cardBorder: '#da987366', accent: '#da9873', btnBg: '#29140f', activeTabBg: '#da9873', activeTabText: '#08080A', vibeTagline: 'Rose Amber · Luminous Sandalwood' },
+        { sectionBg: 'radial-gradient(ellipse at 50% 0%, #211f2b 0%, #121114 54%, #08080A 100%)', cardBg: 'rgba(20, 18, 20, 0.88)', cardBorder: '#a8a3c166', accent: '#a8a3c1', btnBg: '#13121a', activeTabBg: '#a8a3c1', activeTabText: '#08080A', vibeTagline: 'Nocturnal Walnut · Dark Resin' },
+        { sectionBg: 'radial-gradient(ellipse at 50% 0%, #302d28 0%, #121114 54%, #08080A 100%)', cardBg: 'rgba(20, 18, 20, 0.88)', cardBorder: '#e4daca66', accent: '#e4daca', btnBg: '#201d1a', activeTabBg: '#e4daca', activeTabText: '#08080A', vibeTagline: 'Pearl Ivory · Soft Light' },
+        { sectionBg: 'radial-gradient(ellipse at 50% 0%, #30242e 0%, #121114 54%, #08080A 100%)', cardBg: 'rgba(20, 18, 20, 0.88)', cardBorder: '#b7a0b566', accent: '#b7a0b5', btnBg: '#201820', activeTabBg: '#b7a0b5', activeTabText: '#08080A', vibeTagline: 'Muted Mauve · Iris Silhouette' },
+        { sectionBg: 'radial-gradient(ellipse at 50% 0%, #38161f 0%, #121114 54%, #08080A 100%)', cardBg: 'rgba(20, 18, 20, 0.88)', cardBorder: '#c77b8b66', accent: '#c77b8b', btnBg: '#270f15', activeTabBg: '#c77b8b', activeTabText: '#08080A', vibeTagline: 'Velvet Burgundy · Deep Bloom' },
+        { sectionBg: 'radial-gradient(ellipse at 50% 0%, #39251e 0%, #121114 54%, #08080A 100%)', cardBg: 'rgba(20, 18, 20, 0.88)', cardBorder: '#e6a17a66', accent: '#e6a17a', btnBg: '#281a15', activeTabBg: '#e6a17a', activeTabText: '#08080A', vibeTagline: 'Peach Gold · Bright Citrus' },
+        { sectionBg: 'radial-gradient(ellipse at 50% 0%, #301a2a 0%, #121114 54%, #08080A 100%)', cardBg: 'rgba(20, 18, 20, 0.88)', cardBorder: '#b47b9d66', accent: '#b47b9d', btnBg: '#21131e', activeTabBg: '#b47b9d', activeTabText: '#08080A', vibeTagline: 'Dark Plum · Exotic Fruit' },
+        { sectionBg: 'radial-gradient(ellipse at 50% 0%, #302318 0%, #121114 54%, #08080A 100%)', cardBg: 'rgba(20, 18, 20, 0.88)', cardBorder: '#b99a7666', accent: '#b99a76', btnBg: '#21170f', activeTabBg: '#b99a76', activeTabText: '#08080A', vibeTagline: 'Dark Almond · Warm Timber' }
+      ];
+
+      // --- Catalogue expansion: 12 product routes, collection navigation, and data-driven previews ---
+      studyKeys = FRAGRANCES.map(function (f) { return f.id; });
+      CATALOGUE_PRODUCTS = {};
+      FRAGRANCES.forEach(function (f, i) {
+        CATALOGUE_PRODUCTS[f.id] = { id: f.id, index: i, title: f.name, image: f.image };
+        SIZES.forEach(function (size) {
+          var sku = f.id + '-' + size.ml;
+          CATALOGUE_PRODUCTS[sku] = { id: sku, index: i, title: f.name, price: size.price, volume: size.ml + ' ml', vessel: f.formulation, image: f.image };
+        });
+      });
+
+      // Keep discovery selection state aligned with all twelve fragrances.
+      discoveryCounts = new Array(FRAGRANCES.length).fill(0);
+      for (var dc = 0; dc < Math.min(discoveryTier, FRAGRANCES.length); dc++) discoveryCounts[dc] = 1;
+
+      window.selectDiscoveryTier = function (tier) {
+        discoveryTier = (tier === 3 || tier === 6 || tier === 1) ? tier : 6;
+        discoveryCounts = new Array(FRAGRANCES.length).fill(0);
+        var baseCount = discoveryTier === 6 ? 6 : (discoveryTier === 3 ? 3 : 1);
+        for (var di = 0; di < Math.min(baseCount, FRAGRANCES.length); di++) discoveryCounts[di] = 1;
+        renderDiscoverySubmenu();
+      };
+      window.adjustDiscoveryCount = function (fragIdx, delta) {
+        if (fragIdx < 0 || fragIdx >= FRAGRANCES.length) return;
+        var total = discoveryCounts.reduce(function (sum, n) { return sum + n; }, 0);
+        if (discoveryTier === 1) {
+          discoveryCounts = new Array(FRAGRANCES.length).fill(0);
+          discoveryCounts[fragIdx] = 1;
+          renderDiscoverySubmenu();
+          return;
+        }
+        var nextVal = (discoveryCounts[fragIdx] || 0) + delta;
+        if (nextVal < 0) return;
+        if (delta > 0 && total >= discoveryTier) {
+          for (var oi = 0; oi < FRAGRANCES.length; oi++) {
+            if (oi !== fragIdx && discoveryCounts[oi] > 0) {
+              discoveryCounts[oi] -= 1;
+              discoveryCounts[fragIdx] += 1;
+              renderDiscoverySubmenu();
+              return;
+            }
+          }
+          return;
+        }
+        discoveryCounts[fragIdx] = nextVal;
+        renderDiscoverySubmenu();
+      };
+
+      // Rebuild all product controls from the same source of truth.
+      function zaryaBuildFragranceNav() {
+        var menu = document.getElementById('fragrance-menu-list');
+        var tabs = document.getElementById('prod-switch-tabs');
+        var select = document.getElementById('inq-interest');
+        if (menu) {
+          menu.innerHTML = '';
+          [['men', 'Fragrances for Men'], ['women', 'Fragrances for Women']].forEach(function (group) {
+            var section = document.createElement('div');
+            section.className = 'mb-4';
+            var heading = document.createElement('button');
+            heading.type = 'button';
+            heading.className = 'w-full flex items-center justify-between py-2 text-[10px] font-sans uppercase tracking-wide-caps text-gold border-b border-white/10';
+            heading.innerHTML = '<span>' + group[1] + '</span><span aria-hidden="true">↗</span>';
+            heading.addEventListener('click', function () { window.closeNavDrawer(); window.shopCollection(group[0]); });
+            section.appendChild(heading);
+            var links = document.createElement('div');
+            links.className = 'pt-2 space-y-1';
+            FRAGRANCES.filter(function (f) { return f.gender === group[0]; }).forEach(function (f) {
+              var idx = FRAGRANCES.indexOf(f);
+              var b = document.createElement('button');
+              b.type = 'button';
+              b.className = 'w-full text-left py-1.5 text-xs font-sans text-bone/80 hover:text-gold transition-colors';
+              b.textContent = f.name;
+              b.addEventListener('click', function () { window.openPerfumePage(idx); });
+              links.appendChild(b);
+            });
+            section.appendChild(links);
+            menu.appendChild(section);
+          });
+        }
+        if (tabs) {
+          tabs.innerHTML = '';
+          FRAGRANCES.forEach(function (f, idx) {
+            var b = document.createElement('button');
+            b.type = 'button';
+            b.setAttribute('data-prod-tab', String(idx));
+            b.setAttribute('role', 'tab');
+            b.className = 'prod-switch-tab px-3 py-1.5 whitespace-nowrap text-[10px] font-sans uppercase tracking-wide-caps border border-white/15 text-mineral hover:text-bone';
+            b.textContent = String(idx + 1).padStart(2, '0') + ' ' + f.name;
+            b.addEventListener('click', function () { window.openPerfumePage(idx); });
+            tabs.appendChild(b);
+          });
+        }
+        if (select) {
+          Array.from(select.options).forEach(function (o) {
+            if (o.hasAttribute('data-zarya-fragrance-option') || /^study-[123]$/.test(o.value)) o.remove();
+          });
+          FRAGRANCES.forEach(function (f) {
+            var opt = document.createElement('option');
+            opt.value = f.id;
+            opt.textContent = (f.gender === 'men' ? 'Men · ' : 'Women · ') + f.name;
+            opt.setAttribute('data-zarya-fragrance-option', 'true');
+            var before = select.querySelector('option[value="coffret"]');
+            select.insertBefore(opt, before || null);
+          });
+        }
+      }
+
+      window.shopCollection = function (gender) {
+        window.__zaryaRouteSyncing = true;
+        window.navigateTo('fragrances', true);
+        window.filterCatalogue(gender || 'all');
+        window.__zaryaRouteSyncing = false;
+        zaryaSetPath(gender === 'men' ? '/fragrances/men/' : (gender === 'women' ? '/fragrances/women/' : '/fragrances/'));
+      };
+      window.filterCatalogue = function (gender) {
+        gender = (gender === 'men' || gender === 'women') ? gender : 'all';
+        if (!window.__zaryaRouteSyncing) {
+          zaryaSetPath(gender === 'men' ? '/fragrances/men/' : (gender === 'women' ? '/fragrances/women/' : '/fragrances/'));
+        }
+        var grid = document.getElementById('fragrance-catalogue-grid');
+        if (!grid) return;
+        grid.querySelectorAll('[data-cat-item]').forEach(function (card) {
+          card.classList.toggle('hidden', gender !== 'all' && card.getAttribute('data-cat-item') !== gender);
+        });
+        grid.querySelectorAll('[data-zarya-collection-group]').forEach(function (group) {
+          group.classList.toggle('hidden', gender !== 'all' && group.getAttribute('data-zarya-collection-group') !== gender);
+        });
+        grid.querySelectorAll('[data-zarya-gender-filter]').forEach(function (b) {
+          var active = b.getAttribute('data-zarya-gender-filter') === gender;
+          b.className = active
+            ? 'px-4 py-2 text-[11px] font-sans uppercase tracking-wide-caps bg-bone text-obsidian'
+            : 'px-4 py-2 text-[11px] font-sans uppercase tracking-wide-caps border border-white/20 text-bone hover:border-gold';
+        });
+      };
+
+      function zaryaCardMarkup(f, idx, homePreview) {
+        var article = document.createElement('article');
+        article.className = homePreview
+          ? 'snap-start shrink-0 w-40 sm:w-48 group'
+          : 'bg-obsidian-card border border-white/10 p-4 sm:p-6 group';
+        article.setAttribute('data-cat-item', f.gender);
+        article.style.cursor = 'pointer';
+        article.addEventListener('click', function (event) {
+          if (!event.target.closest('button')) window.openPerfumePage(idx);
+        });
+        var button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'block w-full text-left';
+        button.setAttribute('aria-label', 'Open ' + f.name + ' fragrance page');
+        button.addEventListener('click', function () { window.openPerfumePage(idx); });
+        var im = document.createElement('img');
+        im.src = f.image || ZARYA_ASSETS.product_placeholder;
+        im.alt = f.name + ' fragrance product photograph placeholder';
+        im.loading = 'lazy';
+        im.className = homePreview
+          ? 'w-full aspect-[4/5] object-cover border border-white/10 bg-obsidian'
+          : 'w-full aspect-[4/5] sm:aspect-[5/4] object-cover border border-white/10 bg-obsidian';
+        button.appendChild(im);
+        var p = document.createElement('p');
+        p.className = 'mt-3 text-[9px] font-sans uppercase tracking-wide-caps text-gold';
+        p.textContent = f.gender === 'men' ? 'The Men’s Collection' : 'The Women’s Collection';
+        var title = document.createElement('h3');
+        title.className = 'mt-1 font-serif text-xl sm:text-2xl font-normal text-bone group-hover:text-gold transition-colors';
+        title.textContent = f.name;
+        var link = document.createElement('span');
+        link.className = 'mt-2 inline-block text-[10px] font-sans uppercase tracking-wide-caps text-mineral group-hover:text-bone';
+        link.textContent = 'Explore fragrance →';
+        article.appendChild(button);
+        article.appendChild(p);
+        article.appendChild(title);
+        article.appendChild(link);
+        return article;
+      }
+
+      function zaryaRenderCollections() {
+        var home = document.getElementById('home-fragrance-preview');
+        if (home) {
+          home.innerHTML = '';
+          FRAGRANCES.forEach(function (f, idx) { home.appendChild(zaryaCardMarkup(f, idx, true)); });
+        }
+        var grid = document.getElementById('fragrance-catalogue-grid');
+        if (grid) {
+          grid.innerHTML = '';
+          var filters = document.createElement('div');
+          filters.className = 'flex flex-wrap gap-2 mb-8';
+          [['all', 'All Fragrances'], ['men', 'Fragrances for Men'], ['women', 'Fragrances for Women']].forEach(function (g) {
+            var b = document.createElement('button');
+            b.type = 'button';
+            b.setAttribute('data-zarya-gender-filter', g[0]);
+            b.className = 'px-4 py-2 text-[11px] font-sans uppercase tracking-wide-caps border border-white/20 text-bone hover:border-gold';
+            b.textContent = g[1];
+            b.addEventListener('click', function () { window.filterCatalogue(g[0]); });
+            filters.appendChild(b);
+          });
+          grid.appendChild(filters);
+          [['men', 'The Men’s Collection'], ['women', 'The Women’s Collection']].forEach(function (g) {
+            var group = document.createElement('section');
+            group.className = 'mb-12';
+            group.setAttribute('data-zarya-collection-group', g[0]);
+            var heading = document.createElement('h2');
+            heading.className = 'font-serif text-2xl sm:text-3xl mb-5';
+            heading.textContent = g[1];
+            group.appendChild(heading);
+            var cards = document.createElement('div');
+            cards.className = 'grid grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6';
+            FRAGRANCES.forEach(function (f, idx) {
+              if (f.gender === g[0]) cards.appendChild(zaryaCardMarkup(f, idx, false));
+            });
+            group.appendChild(cards);
+            grid.appendChild(group);
+          });
+        }
+      }
+
+      // Product information keeps verified pyramids; pending entries state the gap instead of inventing ingredients.
+      function zaryaRenderAll() {
+        zaryaBuildFragranceNav();
+        zaryaRenderCollections();
+        renderDiscoverySubmenu();
+      }
+      zaryaRenderAll();
+      // Render the canonical route on direct load, refresh, and browser-history navigation.
+      zaryaRenderRoute(window.location.pathname + window.location.hash, true);
+
+    })();
+  </script>
+</body>
+</html>
